@@ -16,7 +16,7 @@ def save(name, obj):
 company = {
     "name": "갑코딩", "system": "통합물류관리시스템", "systemCode": "WMS", "version": "2.4.1",
     "baseDate": BASE.isoformat(),
-    "address": "경기도 평택시 포승읍 물류단지로 100", "tel": "031-000-1000", "logo": ""
+    "address": "경기도 평택시 포승읍 물류단지로 100", "tel": "031-000-1000", "logo": "assets/logo.png"
 }
 
 centers = [
