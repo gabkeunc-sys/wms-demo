@@ -71,7 +71,7 @@ GUI 버튼과 자연어 명령은 같은 업무 함수(`js/ops.js`)를 호출한
 
 ## 로고
 
-로고는 `assets/logo.png`(정사각형, 투명 배경)이며 `data/company.json`의 `"logo"` 값으로 지정한다. 교체할 때는 같은 파일명으로 덮어쓴다.
+로고는 `assets/logo.png`(정사각형, 투명 배경)이며 `data/company.json`의 `"logo"` 값으로 지정한다. 브라우저 탭 아이콘(`assets/favicon.png`, `favicon.ico`)과 홈 화면 아이콘(`assets/apple-touch-icon.png`)도 같은 로고로 만들었다. 로고를 바꾸면 세 아이콘 파일도 함께 교체한다.
 
 ## 도구
 
