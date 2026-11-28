@@ -1,0 +1,3424 @@
+[
+ {
+  "date": "2026-11-28",
+  "type": "출고",
+  "item": "IC-3004",
+  "warehouse": "B",
+  "location": "B-01-01",
+  "qty": -4,
+  "refNo": "OB2611280008",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-28",
+  "type": "출고",
+  "item": "WB-8001",
+  "warehouse": "A",
+  "location": "A-04-02",
+  "qty": -10,
+  "refNo": "OB2611280004",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "출고",
+  "item": "AF-2002",
+  "warehouse": "B",
+  "location": "B-03-02",
+  "qty": -48,
+  "refNo": "OB2611270011",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "출고",
+  "item": "SB-5002",
+  "warehouse": "A",
+  "location": "A-04-02",
+  "qty": -7,
+  "refNo": "OB2611270010",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "출고",
+  "item": "WP-5003",
+  "warehouse": "A",
+  "location": "A-03-03",
+  "qty": -8,
+  "refNo": "OB2611270009",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "출고",
+  "item": "AF-2002",
+  "warehouse": "B",
+  "location": "B-03-02",
+  "qty": -39,
+  "refNo": "OB2611270008",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "출고",
+  "item": "TS-5006",
+  "warehouse": "A",
+  "location": "A-02-03",
+  "qty": -15,
+  "refNo": "OB2611270007",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "출고",
+  "item": "GR-7006",
+  "warehouse": "E",
+  "location": "E-04-02",
+  "qty": -26,
+  "refNo": "OB2611270006",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "출고",
+  "item": "IC-3004",
+  "warehouse": "B",
+  "location": "B-01-01",
+  "qty": -6,
+  "refNo": "OB2611270005",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "출고",
+  "item": "BF-1004",
+  "warehouse": "E",
+  "location": "E-04-03",
+  "qty": -12,
+  "refNo": "OB2611270004",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "출고",
+  "item": "GK-5005",
+  "warehouse": "A",
+  "location": "A-06-04",
+  "qty": -9,
+  "refNo": "OB2611270003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "출고",
+  "item": "GR-7006",
+  "warehouse": "E",
+  "location": "E-04-02",
+  "qty": -5,
+  "refNo": "OB2611270002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "출고",
+  "item": "BF-1004",
+  "warehouse": "E",
+  "location": "E-04-03",
+  "qty": -26,
+  "refNo": "OB2611270001",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "입고",
+  "item": "BD-1003",
+  "warehouse": "C",
+  "location": "C-05-02",
+  "qty": 60,
+  "refNo": "IN2611270003",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "입고",
+  "item": "BJ-5009",
+  "warehouse": "A",
+  "location": "A-02-03",
+  "qty": 40,
+  "refNo": "IN2611270002",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-27",
+  "type": "입고",
+  "item": "TL-4003",
+  "warehouse": "B",
+  "location": "B-06-04",
+  "qty": 510,
+  "refNo": "IN2611270001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "출고",
+  "item": "GK-5005",
+  "warehouse": "A",
+  "location": "A-06-04",
+  "qty": -11,
+  "refNo": "OB2611260010",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "출고",
+  "item": "HL-4002",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": -3,
+  "refNo": "OB2611260009",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "출고",
+  "item": "EO-7001",
+  "warehouse": "E",
+  "location": "E-06-02",
+  "qty": -19,
+  "refNo": "OB2611260008",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "출고",
+  "item": "EO-7001",
+  "warehouse": "E",
+  "location": "E-06-02",
+  "qty": -39,
+  "refNo": "OB2611260006",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "출고",
+  "item": "BJ-5009",
+  "warehouse": "A",
+  "location": "A-04-03",
+  "qty": -7,
+  "refNo": "OB2611260005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "출고",
+  "item": "WP-5003",
+  "warehouse": "A",
+  "location": "A-03-03",
+  "qty": -1,
+  "refNo": "OB2611260004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "출고",
+  "item": "BT-3001",
+  "warehouse": "C",
+  "location": "C-04-04",
+  "qty": -8,
+  "refNo": "OB2611260003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "출고",
+  "item": "SB-5002",
+  "warehouse": "A",
+  "location": "A-04-02",
+  "qty": -18,
+  "refNo": "OB2611260002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "출고",
+  "item": "RH-6003",
+  "warehouse": "A",
+  "location": "A-01-01",
+  "qty": -6,
+  "refNo": "OB2611260001",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "이동",
+  "item": "SP-3003",
+  "warehouse": "B",
+  "location": "B-05-03 → B-01-03",
+  "qty": 74,
+  "refNo": "MV261126-21",
+  "user": "parkjh"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "입고",
+  "item": "TV-9004",
+  "warehouse": "D",
+  "location": "D-04-03",
+  "qty": 480,
+  "refNo": "IN2611260003",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "입고",
+  "item": "FS-8004",
+  "warehouse": "B",
+  "location": "B-06-02",
+  "qty": 100,
+  "refNo": "IN2611260002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "입고",
+  "item": "BS-1005",
+  "warehouse": "A",
+  "location": "A-03-03",
+  "qty": 40,
+  "refNo": "IN2611260001",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "조정",
+  "item": "FL-4004",
+  "warehouse": "B",
+  "location": "B-05-03",
+  "qty": -2,
+  "refNo": "AJ261126-28",
+  "user": "parkjh",
+  "remark": "정기 재고실사 차이"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "조정",
+  "item": "SM-3006",
+  "warehouse": "D",
+  "location": "D-01-04",
+  "qty": -2,
+  "refNo": "AJ261126-08",
+  "user": "parkjh",
+  "remark": "정기 재고실사 차이"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "출고",
+  "item": "HL-4001",
+  "warehouse": "B",
+  "location": "B-03-02",
+  "qty": -25,
+  "refNo": "OB2611250009",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "출고",
+  "item": "BP-1001",
+  "warehouse": "A",
+  "location": "A-04-04",
+  "qty": -69,
+  "refNo": "OB2611250008",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "출고",
+  "item": "TL-4003",
+  "warehouse": "B",
+  "location": "B-03-01",
+  "qty": -72,
+  "refNo": "OB2611250007",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "출고",
+  "item": "CF-2003",
+  "warehouse": "B",
+  "location": "B-02-02",
+  "qty": -49,
+  "refNo": "OB2611250005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "출고",
+  "item": "CF-2003",
+  "warehouse": "B",
+  "location": "B-02-02",
+  "qty": -80,
+  "refNo": "OB2611250004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "출고",
+  "item": "BT-3002",
+  "warehouse": "C",
+  "location": "C-04-01",
+  "qty": -3,
+  "refNo": "OB2611250003",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "출고",
+  "item": "CF-2003",
+  "warehouse": "B",
+  "location": "B-02-02",
+  "qty": -30,
+  "refNo": "OB2611250002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "출고",
+  "item": "SM-3006",
+  "warehouse": "C",
+  "location": "C-02-04",
+  "qty": -1,
+  "refNo": "OB2611250001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "입고",
+  "item": "SP-3003",
+  "warehouse": "B",
+  "location": "B-05-03",
+  "qty": 329,
+  "refNo": "IN2611250008",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "입고",
+  "item": "WP-5003",
+  "warehouse": "A",
+  "location": "A-06-03",
+  "qty": 17,
+  "refNo": "IN2611250007",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "입고",
+  "item": "PS-7005",
+  "warehouse": "E",
+  "location": "E-02-02",
+  "qty": 73,
+  "refNo": "IN2611250006",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "입고",
+  "item": "TV-9004",
+  "warehouse": "D",
+  "location": "D-03-02",
+  "qty": 430,
+  "refNo": "IN2611250005",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "입고",
+  "item": "SB-5002",
+  "warehouse": "A",
+  "location": "A-05-01",
+  "qty": 120,
+  "refNo": "IN2611250004",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "입고",
+  "item": "TR-9001",
+  "warehouse": "D",
+  "location": "D-04-01",
+  "qty": 60,
+  "refNo": "IN2611250003",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "입고",
+  "item": "TR-9003",
+  "warehouse": "D",
+  "location": "D-04-03",
+  "qty": 33,
+  "refNo": "IN2611250002",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "입고",
+  "item": "TV-9004",
+  "warehouse": "D",
+  "location": "D-05-02",
+  "qty": 430,
+  "refNo": "IN2611250001",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "출고",
+  "item": "PS-7005",
+  "warehouse": "E",
+  "location": "E-04-01",
+  "qty": -6,
+  "refNo": "OB2611240011",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "출고",
+  "item": "GR-7006",
+  "warehouse": "E",
+  "location": "E-04-02",
+  "qty": -10,
+  "refNo": "OB2611240010",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "출고",
+  "item": "FS-8004",
+  "warehouse": "B",
+  "location": "B-02-01",
+  "qty": -18,
+  "refNo": "OB2611240009",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "출고",
+  "item": "GR-7006",
+  "warehouse": "E",
+  "location": "E-04-02",
+  "qty": -29,
+  "refNo": "OB2611240008",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "출고",
+  "item": "AT-7003",
+  "warehouse": "E",
+  "location": "E-04-01",
+  "qty": -20,
+  "refNo": "OB2611240007",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "출고",
+  "item": "AF-2002",
+  "warehouse": "B",
+  "location": "B-03-02",
+  "qty": -23,
+  "refNo": "OB2611240006",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "출고",
+  "item": "CF-2003",
+  "warehouse": "B",
+  "location": "B-02-02",
+  "qty": -48,
+  "refNo": "OB2611240005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "출고",
+  "item": "SA-5007",
+  "warehouse": "C",
+  "location": "C-04-04",
+  "qty": -7,
+  "refNo": "OB2611240004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "출고",
+  "item": "WB-8001",
+  "warehouse": "A",
+  "location": "A-04-02",
+  "qty": -39,
+  "refNo": "OB2611240003",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "출고",
+  "item": "RH-6003",
+  "warehouse": "A",
+  "location": "A-01-01",
+  "qty": -11,
+  "refNo": "OB2611240002",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "출고",
+  "item": "EM-5004",
+  "warehouse": "C",
+  "location": "C-03-02",
+  "qty": -12,
+  "refNo": "OB2611240001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "입고",
+  "item": "EM-5004",
+  "warehouse": "C",
+  "location": "C-05-02",
+  "qty": 30,
+  "refNo": "IN2611240003",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "입고",
+  "item": "HL-4001",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": 260,
+  "refNo": "IN2611240002",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "입고",
+  "item": "RD-6001",
+  "warehouse": "C",
+  "location": "C-01-04",
+  "qty": 20,
+  "refNo": "IN2611240001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "출고",
+  "item": "IC-3004",
+  "warehouse": "B",
+  "location": "B-01-01",
+  "qty": -19,
+  "refNo": "OB2611230011",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "출고",
+  "item": "RD-6001",
+  "warehouse": "C",
+  "location": "C-01-03",
+  "qty": -4,
+  "refNo": "OB2611230010",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "출고",
+  "item": "TR-9003",
+  "warehouse": "D",
+  "location": "D-03-01",
+  "qty": -20,
+  "refNo": "OB2611230009",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "출고",
+  "item": "FS-8004",
+  "warehouse": "B",
+  "location": "B-02-01",
+  "qty": -15,
+  "refNo": "OB2611230008",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "출고",
+  "item": "TR-9001",
+  "warehouse": "D",
+  "location": "D-03-04",
+  "qty": -20,
+  "refNo": "OB2611230007",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "출고",
+  "item": "FL-4004",
+  "warehouse": "B",
+  "location": "B-05-03",
+  "qty": -35,
+  "refNo": "OB2611230006",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "출고",
+  "item": "EO-7002",
+  "warehouse": "E",
+  "location": "E-02-02",
+  "qty": -9,
+  "refNo": "OB2611230005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "출고",
+  "item": "SM-3006",
+  "warehouse": "C",
+  "location": "C-02-04",
+  "qty": -4,
+  "refNo": "OB2611230004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "출고",
+  "item": "BT-3002",
+  "warehouse": "C",
+  "location": "C-04-01",
+  "qty": -6,
+  "refNo": "OB2611230003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "출고",
+  "item": "WF-7004",
+  "warehouse": "E",
+  "location": "E-02-03",
+  "qty": -53,
+  "refNo": "OB2611230002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "출고",
+  "item": "BJ-5009",
+  "warehouse": "A",
+  "location": "A-04-03",
+  "qty": -14,
+  "refNo": "OB2611230001",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "입고",
+  "item": "FF-2004",
+  "warehouse": "B",
+  "location": "B-05-04",
+  "qty": 130,
+  "refNo": "IN2611230003",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "입고",
+  "item": "RW-8003",
+  "warehouse": "A",
+  "location": "A-02-01",
+  "qty": 40,
+  "refNo": "IN2611230002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "입고",
+  "item": "WP-5003",
+  "warehouse": "A",
+  "location": "A-03-01",
+  "qty": 20,
+  "refNo": "IN2611230001",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-22",
+  "type": "이동",
+  "item": "CB-8005",
+  "warehouse": "B",
+  "location": "B-04-01 → B-05-02",
+  "qty": 36,
+  "refNo": "MV261122-29",
+  "user": "parkjh"
+ },
+ {
+  "date": "2026-11-22",
+  "type": "입고",
+  "item": "AT-7003",
+  "warehouse": "E",
+  "location": "E-01-01",
+  "qty": 60,
+  "refNo": "IN2611220002",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-22",
+  "type": "입고",
+  "item": "BS-1005",
+  "warehouse": "A",
+  "location": "A-05-01",
+  "qty": 30,
+  "refNo": "IN2611220001",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-21",
+  "type": "출고",
+  "item": "WF-7004",
+  "warehouse": "E",
+  "location": "E-02-03",
+  "qty": -106,
+  "refNo": "OB2611210002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-21",
+  "type": "출고",
+  "item": "IC-3004",
+  "warehouse": "B",
+  "location": "B-01-01",
+  "qty": -13,
+  "refNo": "OB2611210001",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-21",
+  "type": "입고",
+  "item": "SM-3006",
+  "warehouse": "C",
+  "location": "C-04-02",
+  "qty": 10,
+  "refNo": "IN2611210003",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-21",
+  "type": "입고",
+  "item": "BP-1002",
+  "warehouse": "A",
+  "location": "A-03-04",
+  "qty": 180,
+  "refNo": "IN2611210002",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-21",
+  "type": "입고",
+  "item": "TB-5001",
+  "warehouse": "A",
+  "location": "A-05-04",
+  "qty": 20,
+  "refNo": "IN2611210001",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "출고",
+  "item": "HL-4002",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": -9,
+  "refNo": "OB2611200011",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "출고",
+  "item": "WF-7004",
+  "warehouse": "E",
+  "location": "E-02-03",
+  "qty": -77,
+  "refNo": "OB2611200010",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "출고",
+  "item": "WP-5003",
+  "warehouse": "A",
+  "location": "A-03-03",
+  "qty": -2,
+  "refNo": "OB2611200009",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "출고",
+  "item": "AF-2002",
+  "warehouse": "B",
+  "location": "B-03-02",
+  "qty": -90,
+  "refNo": "OB2611200008",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "출고",
+  "item": "CF-6004",
+  "warehouse": "C",
+  "location": "C-06-04",
+  "qty": -3,
+  "refNo": "OB2611200007",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "출고",
+  "item": "IC-3004",
+  "warehouse": "B",
+  "location": "B-01-01",
+  "qty": -29,
+  "refNo": "OB2611200006",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "출고",
+  "item": "BF-1004",
+  "warehouse": "E",
+  "location": "E-04-03",
+  "qty": -12,
+  "refNo": "OB2611200005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "출고",
+  "item": "GK-5005",
+  "warehouse": "A",
+  "location": "A-06-04",
+  "qty": -11,
+  "refNo": "OB2611200004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "출고",
+  "item": "RH-6003",
+  "warehouse": "A",
+  "location": "A-01-01",
+  "qty": -23,
+  "refNo": "OB2611200003",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "출고",
+  "item": "OF-2001",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": -26,
+  "refNo": "OB2611200002",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "출고",
+  "item": "IC-3004",
+  "warehouse": "B",
+  "location": "B-01-01",
+  "qty": -21,
+  "refNo": "OB2611200001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "입고",
+  "item": "BS-1005",
+  "warehouse": "A",
+  "location": "A-05-04",
+  "qty": 50,
+  "refNo": "IN2611200004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "입고",
+  "item": "TR-9002",
+  "warehouse": "D",
+  "location": "D-05-01",
+  "qty": 90,
+  "refNo": "IN2611200003",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "입고",
+  "item": "GK-5005",
+  "warehouse": "A",
+  "location": "A-04-01",
+  "qty": 10,
+  "refNo": "IN2611200002",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "입고",
+  "item": "CF-2003",
+  "warehouse": "B",
+  "location": "B-02-04",
+  "qty": 220,
+  "refNo": "IN2611200001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "출고",
+  "item": "RH-6003",
+  "warehouse": "A",
+  "location": "A-01-01",
+  "qty": -13,
+  "refNo": "OB2611190010",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "출고",
+  "item": "WN-9005",
+  "warehouse": "D",
+  "location": "D-02-02",
+  "qty": -15,
+  "refNo": "OB2611190009",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "출고",
+  "item": "WB-8001",
+  "warehouse": "A",
+  "location": "A-04-02",
+  "qty": -28,
+  "refNo": "OB2611190008",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "출고",
+  "item": "CV-5008",
+  "warehouse": "C",
+  "location": "C-01-03",
+  "qty": -7,
+  "refNo": "OB2611190007",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "출고",
+  "item": "IC-3004",
+  "warehouse": "B",
+  "location": "B-01-01",
+  "qty": -8,
+  "refNo": "OB2611190006",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "출고",
+  "item": "WP-5003",
+  "warehouse": "A",
+  "location": "A-03-03",
+  "qty": -8,
+  "refNo": "OB2611190005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "출고",
+  "item": "WN-9005",
+  "warehouse": "D",
+  "location": "D-02-02",
+  "qty": -55,
+  "refNo": "OB2611190004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "출고",
+  "item": "EM-5004",
+  "warehouse": "C",
+  "location": "C-03-02",
+  "qty": -4,
+  "refNo": "OB2611190003",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "출고",
+  "item": "CL-6002",
+  "warehouse": "E",
+  "location": "E-05-04",
+  "qty": -43,
+  "refNo": "OB2611190002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "출고",
+  "item": "BT-3002",
+  "warehouse": "C",
+  "location": "C-04-01",
+  "qty": -3,
+  "refNo": "OB2611190001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "입고",
+  "item": "AF-2002",
+  "warehouse": "B",
+  "location": "B-04-04",
+  "qty": 280,
+  "refNo": "IN2611190004",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "입고",
+  "item": "SP-3003",
+  "warehouse": "B",
+  "location": "B-03-03",
+  "qty": 410,
+  "refNo": "IN2611190003",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "입고",
+  "item": "BS-1005",
+  "warehouse": "A",
+  "location": "A-02-02",
+  "qty": 60,
+  "refNo": "IN2611190002",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "입고",
+  "item": "HL-4001",
+  "warehouse": "B",
+  "location": "B-05-02",
+  "qty": 160,
+  "refNo": "IN2611190001",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-19",
+  "type": "조정",
+  "item": "BP-1002",
+  "warehouse": "D",
+  "location": "D-05-01",
+  "qty": -3,
+  "refNo": "AJ261119-30",
+  "user": "parkjh",
+  "remark": "정기 재고실사 차이"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "출고",
+  "item": "PS-7005",
+  "warehouse": "E",
+  "location": "E-04-01",
+  "qty": -20,
+  "refNo": "OB2611180010",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "출고",
+  "item": "IC-3004",
+  "warehouse": "B",
+  "location": "B-01-01",
+  "qty": -8,
+  "refNo": "OB2611180009",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "출고",
+  "item": "WB-8002",
+  "warehouse": "A",
+  "location": "A-02-03",
+  "qty": -44,
+  "refNo": "OB2611180008",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "출고",
+  "item": "CF-6004",
+  "warehouse": "C",
+  "location": "C-06-04",
+  "qty": -1,
+  "refNo": "OB2611180007",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "출고",
+  "item": "BD-1003",
+  "warehouse": "C",
+  "location": "C-04-01",
+  "qty": -19,
+  "refNo": "OB2611180006",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "출고",
+  "item": "TL-4003",
+  "warehouse": "B",
+  "location": "B-03-01",
+  "qty": -41,
+  "refNo": "OB2611180005",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "출고",
+  "item": "GR-7006",
+  "warehouse": "E",
+  "location": "E-04-02",
+  "qty": -10,
+  "refNo": "OB2611180004",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "출고",
+  "item": "SA-5007",
+  "warehouse": "C",
+  "location": "C-04-04",
+  "qty": -5,
+  "refNo": "OB2611180003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "출고",
+  "item": "RD-6001",
+  "warehouse": "C",
+  "location": "C-01-03",
+  "qty": -4,
+  "refNo": "OB2611180002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "출고",
+  "item": "GK-5005",
+  "warehouse": "A",
+  "location": "A-06-04",
+  "qty": -6,
+  "refNo": "OB2611180001",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "입고",
+  "item": "FL-4004",
+  "warehouse": "B",
+  "location": "B-06-01",
+  "qty": 60,
+  "refNo": "IN2611180008",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "입고",
+  "item": "PS-7005",
+  "warehouse": "E",
+  "location": "E-02-02",
+  "qty": 50,
+  "refNo": "IN2611180007",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "입고",
+  "item": "BP-1001",
+  "warehouse": "A",
+  "location": "A-06-03",
+  "qty": 280,
+  "refNo": "IN2611180006",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "입고",
+  "item": "OF-2001",
+  "warehouse": "B",
+  "location": "B-02-01",
+  "qty": 550,
+  "refNo": "IN2611180005",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "입고",
+  "item": "HL-4002",
+  "warehouse": "B",
+  "location": "B-03-03",
+  "qty": 50,
+  "refNo": "IN2611180004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "입고",
+  "item": "BF-1004",
+  "warehouse": "E",
+  "location": "E-05-04",
+  "qty": 100,
+  "refNo": "IN2611180003",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "입고",
+  "item": "BP-1001",
+  "warehouse": "A",
+  "location": "A-01-04",
+  "qty": 310,
+  "refNo": "IN2611180002",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "입고",
+  "item": "TL-4003",
+  "warehouse": "B",
+  "location": "B-02-02",
+  "qty": 200,
+  "refNo": "IN2611180001",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-18",
+  "type": "조정",
+  "item": "TR-9003",
+  "warehouse": "D",
+  "location": "D-03-01",
+  "qty": -1,
+  "refNo": "AJ261118-05",
+  "user": "parkjh",
+  "remark": "정기 재고실사 차이"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "출고",
+  "item": "CF-2003",
+  "warehouse": "B",
+  "location": "B-02-02",
+  "qty": -60,
+  "refNo": "OB2611170009",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "출고",
+  "item": "BS-1005",
+  "warehouse": "A",
+  "location": "A-02-03",
+  "qty": -12,
+  "refNo": "OB2611170008",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "출고",
+  "item": "BT-3002",
+  "warehouse": "C",
+  "location": "C-04-01",
+  "qty": -5,
+  "refNo": "OB2611170007",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "출고",
+  "item": "BT-3001",
+  "warehouse": "C",
+  "location": "C-04-04",
+  "qty": -14,
+  "refNo": "OB2611170006",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "출고",
+  "item": "EO-7002",
+  "warehouse": "E",
+  "location": "E-02-02",
+  "qty": -23,
+  "refNo": "OB2611170005",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "출고",
+  "item": "WF-7004",
+  "warehouse": "E",
+  "location": "E-02-03",
+  "qty": -82,
+  "refNo": "OB2611170004",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "출고",
+  "item": "SM-3006",
+  "warehouse": "C",
+  "location": "C-02-04",
+  "qty": -1,
+  "refNo": "OB2611170003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "출고",
+  "item": "BP-1001",
+  "warehouse": "A",
+  "location": "A-04-04",
+  "qty": -39,
+  "refNo": "OB2611170002",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "출고",
+  "item": "CV-5008",
+  "warehouse": "C",
+  "location": "C-01-03",
+  "qty": -4,
+  "refNo": "OB2611170001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "입고",
+  "item": "CL-6002",
+  "warehouse": "E",
+  "location": "E-06-03",
+  "qty": 90,
+  "refNo": "IN2611170003",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "입고",
+  "item": "BJ-5009",
+  "warehouse": "A",
+  "location": "A-04-02",
+  "qty": 20,
+  "refNo": "IN2611170002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "입고",
+  "item": "RH-6003",
+  "warehouse": "A",
+  "location": "A-05-03",
+  "qty": 18,
+  "refNo": "IN2611170001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-17",
+  "type": "조정",
+  "item": "BS-1005",
+  "warehouse": "A",
+  "location": "A-02-03",
+  "qty": 1,
+  "refNo": "AJ261117-10",
+  "user": "parkjh",
+  "remark": "정기 재고실사 차이"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "출고",
+  "item": "BJ-5009",
+  "warehouse": "A",
+  "location": "A-04-03",
+  "qty": -6,
+  "refNo": "OB2611160007",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "출고",
+  "item": "FS-8004",
+  "warehouse": "B",
+  "location": "B-02-01",
+  "qty": -12,
+  "refNo": "OB2611160006",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "출고",
+  "item": "WB-8001",
+  "warehouse": "A",
+  "location": "A-04-02",
+  "qty": -30,
+  "refNo": "OB2611160005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "출고",
+  "item": "EO-7001",
+  "warehouse": "E",
+  "location": "E-06-02",
+  "qty": -18,
+  "refNo": "OB2611160004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "출고",
+  "item": "TV-9004",
+  "warehouse": "D",
+  "location": "D-04-02",
+  "qty": -123,
+  "refNo": "OB2611160003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "출고",
+  "item": "BF-1004",
+  "warehouse": "E",
+  "location": "E-04-03",
+  "qty": -11,
+  "refNo": "OB2611160002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "출고",
+  "item": "TB-5001",
+  "warehouse": "A",
+  "location": "A-01-04",
+  "qty": -12,
+  "refNo": "OB2611160001",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "이동",
+  "item": "WB-8002",
+  "warehouse": "A",
+  "location": "A-02-01 → A-02-01",
+  "qty": 26,
+  "refNo": "MV261116-12",
+  "user": "parkjh"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "이동",
+  "item": "AL-3005",
+  "warehouse": "C",
+  "location": "C-05-03 → C-01-01",
+  "qty": 3,
+  "refNo": "MV261116-01",
+  "user": "parkjh"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "입고",
+  "item": "WB-8001",
+  "warehouse": "A",
+  "location": "A-04-02",
+  "qty": 93,
+  "refNo": "IN2611160006",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "입고",
+  "item": "BT-3001",
+  "warehouse": "C",
+  "location": "C-04-02",
+  "qty": 11,
+  "refNo": "IN2611160005",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "입고",
+  "item": "EO-7002",
+  "warehouse": "E",
+  "location": "E-05-02",
+  "qty": 220,
+  "refNo": "IN2611160004",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "입고",
+  "item": "WP-5003",
+  "warehouse": "A",
+  "location": "A-03-01",
+  "qty": 30,
+  "refNo": "IN2611160003",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "입고",
+  "item": "CF-2003",
+  "warehouse": "B",
+  "location": "B-05-02",
+  "qty": 197,
+  "refNo": "IN2611160002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "입고",
+  "item": "BS-1005",
+  "warehouse": "A",
+  "location": "A-03-02",
+  "qty": 30,
+  "refNo": "IN2611160001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-14",
+  "type": "출고",
+  "item": "GK-5005",
+  "warehouse": "A",
+  "location": "A-06-04",
+  "qty": -3,
+  "refNo": "OB2611140001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-14",
+  "type": "입고",
+  "item": "BJ-5009",
+  "warehouse": "A",
+  "location": "A-05-03",
+  "qty": 40,
+  "refNo": "IN2611140005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-14",
+  "type": "입고",
+  "item": "HL-4002",
+  "warehouse": "B",
+  "location": "B-03-01",
+  "qty": 90,
+  "refNo": "IN2611140004",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-14",
+  "type": "입고",
+  "item": "BJ-5009",
+  "warehouse": "A",
+  "location": "A-06-03",
+  "qty": 44,
+  "refNo": "IN2611140003",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-14",
+  "type": "입고",
+  "item": "TL-4003",
+  "warehouse": "B",
+  "location": "B-01-04",
+  "qty": 310,
+  "refNo": "IN2611140002",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-14",
+  "type": "입고",
+  "item": "EO-7001",
+  "warehouse": "E",
+  "location": "E-04-03",
+  "qty": 230,
+  "refNo": "IN2611140001",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-13",
+  "type": "출고",
+  "item": "WN-9005",
+  "warehouse": "D",
+  "location": "D-02-02",
+  "qty": -19,
+  "refNo": "OB2611130008",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-13",
+  "type": "출고",
+  "item": "GR-7006",
+  "warehouse": "E",
+  "location": "E-04-02",
+  "qty": -26,
+  "refNo": "OB2611130007",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-13",
+  "type": "출고",
+  "item": "EO-7001",
+  "warehouse": "E",
+  "location": "E-06-02",
+  "qty": -14,
+  "refNo": "OB2611130006",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-13",
+  "type": "출고",
+  "item": "FL-4004",
+  "warehouse": "B",
+  "location": "B-05-03",
+  "qty": -29,
+  "refNo": "OB2611130005",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-13",
+  "type": "출고",
+  "item": "BT-3002",
+  "warehouse": "C",
+  "location": "C-04-01",
+  "qty": -9,
+  "refNo": "OB2611130004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-13",
+  "type": "출고",
+  "item": "AF-2002",
+  "warehouse": "B",
+  "location": "B-03-02",
+  "qty": -31,
+  "refNo": "OB2611130003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-13",
+  "type": "출고",
+  "item": "SM-3006",
+  "warehouse": "C",
+  "location": "C-02-04",
+  "qty": -1,
+  "refNo": "OB2611130002",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-13",
+  "type": "출고",
+  "item": "AF-2002",
+  "warehouse": "B",
+  "location": "B-03-02",
+  "qty": -56,
+  "refNo": "OB2611130001",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-13",
+  "type": "이동",
+  "item": "AT-7003",
+  "warehouse": "E",
+  "location": "E-04-01 → E-04-01",
+  "qty": 40,
+  "refNo": "MV261113-03",
+  "user": "parkjh"
+ },
+ {
+  "date": "2026-11-13",
+  "type": "입고",
+  "item": "EO-7002",
+  "warehouse": "E",
+  "location": "E-04-02",
+  "qty": 220,
+  "refNo": "IN2611130003",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-13",
+  "type": "입고",
+  "item": "EM-5004",
+  "warehouse": "C",
+  "location": "C-06-03",
+  "qty": 40,
+  "refNo": "IN2611130002",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-13",
+  "type": "입고",
+  "item": "BT-3001",
+  "warehouse": "C",
+  "location": "C-06-02",
+  "qty": 30,
+  "refNo": "IN2611130001",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "출고",
+  "item": "FF-2004",
+  "warehouse": "B",
+  "location": "B-05-04",
+  "qty": -4,
+  "refNo": "OB2611120008",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "출고",
+  "item": "CL-6002",
+  "warehouse": "E",
+  "location": "E-05-04",
+  "qty": -33,
+  "refNo": "OB2611120007",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "출고",
+  "item": "FL-4004",
+  "warehouse": "B",
+  "location": "B-05-03",
+  "qty": -21,
+  "refNo": "OB2611120006",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "출고",
+  "item": "CF-2003",
+  "warehouse": "B",
+  "location": "B-02-02",
+  "qty": -86,
+  "refNo": "OB2611120005",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "출고",
+  "item": "TB-5001",
+  "warehouse": "A",
+  "location": "A-01-04",
+  "qty": -12,
+  "refNo": "OB2611120004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "출고",
+  "item": "TB-5001",
+  "warehouse": "A",
+  "location": "A-01-04",
+  "qty": -3,
+  "refNo": "OB2611120003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "출고",
+  "item": "PS-7005",
+  "warehouse": "E",
+  "location": "E-04-01",
+  "qty": -20,
+  "refNo": "OB2611120002",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "출고",
+  "item": "EO-7001",
+  "warehouse": "E",
+  "location": "E-06-02",
+  "qty": -62,
+  "refNo": "OB2611120001",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "입고",
+  "item": "RD-6001",
+  "warehouse": "C",
+  "location": "C-03-04",
+  "qty": 10,
+  "refNo": "IN2611120008",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "입고",
+  "item": "RH-6003",
+  "warehouse": "A",
+  "location": "A-06-03",
+  "qty": 100,
+  "refNo": "IN2611120007",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "입고",
+  "item": "CF-6004",
+  "warehouse": "C",
+  "location": "C-06-03",
+  "qty": 10,
+  "refNo": "IN2611120006",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "입고",
+  "item": "CB-8005",
+  "warehouse": "B",
+  "location": "B-03-01",
+  "qty": 350,
+  "refNo": "IN2611120005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "입고",
+  "item": "WF-7004",
+  "warehouse": "E",
+  "location": "E-04-03",
+  "qty": 320,
+  "refNo": "IN2611120004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "입고",
+  "item": "HL-4001",
+  "warehouse": "B",
+  "location": "B-05-01",
+  "qty": 340,
+  "refNo": "IN2611120003",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "입고",
+  "item": "BJ-5009",
+  "warehouse": "A",
+  "location": "A-04-04",
+  "qty": 60,
+  "refNo": "IN2611120002",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "입고",
+  "item": "CF-6004",
+  "warehouse": "C",
+  "location": "C-01-01",
+  "qty": 10,
+  "refNo": "IN2611120001",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "출고",
+  "item": "FL-4004",
+  "warehouse": "B",
+  "location": "B-05-03",
+  "qty": -21,
+  "refNo": "OB2611110011",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "출고",
+  "item": "GK-5005",
+  "warehouse": "A",
+  "location": "A-06-04",
+  "qty": -13,
+  "refNo": "OB2611110009",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "출고",
+  "item": "TR-9001",
+  "warehouse": "D",
+  "location": "D-03-04",
+  "qty": -27,
+  "refNo": "OB2611110008",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "출고",
+  "item": "IC-3004",
+  "warehouse": "B",
+  "location": "B-01-01",
+  "qty": -11,
+  "refNo": "OB2611110007",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "출고",
+  "item": "OF-2001",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": -115,
+  "refNo": "OB2611110006",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "출고",
+  "item": "HL-4002",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": -4,
+  "refNo": "OB2611110005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "출고",
+  "item": "RD-6001",
+  "warehouse": "C",
+  "location": "C-01-03",
+  "qty": -2,
+  "refNo": "OB2611110004",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "출고",
+  "item": "WB-8002",
+  "warehouse": "A",
+  "location": "A-02-03",
+  "qty": -30,
+  "refNo": "OB2611110003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "출고",
+  "item": "FL-4004",
+  "warehouse": "B",
+  "location": "B-05-03",
+  "qty": -20,
+  "refNo": "OB2611110002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "출고",
+  "item": "GR-7006",
+  "warehouse": "E",
+  "location": "E-04-02",
+  "qty": -29,
+  "refNo": "OB2611110001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "입고",
+  "item": "IC-3004",
+  "warehouse": "B",
+  "location": "B-03-04",
+  "qty": 30,
+  "refNo": "IN2611110007",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "입고",
+  "item": "CB-8005",
+  "warehouse": "B",
+  "location": "B-03-04",
+  "qty": 280,
+  "refNo": "IN2611110006",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "입고",
+  "item": "CF-6004",
+  "warehouse": "C",
+  "location": "C-03-01",
+  "qty": 10,
+  "refNo": "IN2611110005",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "입고",
+  "item": "AT-7003",
+  "warehouse": "E",
+  "location": "E-03-01",
+  "qty": 120,
+  "refNo": "IN2611110004",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "입고",
+  "item": "TL-4003",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": 410,
+  "refNo": "IN2611110003",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "입고",
+  "item": "RH-6003",
+  "warehouse": "A",
+  "location": "A-05-02",
+  "qty": 100,
+  "refNo": "IN2611110002",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "입고",
+  "item": "BP-1002",
+  "warehouse": "A",
+  "location": "A-01-04",
+  "qty": 160,
+  "refNo": "IN2611110001",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "조정",
+  "item": "AT-7003",
+  "warehouse": "E",
+  "location": "E-05-02",
+  "qty": 2,
+  "refNo": "AJ261111-15",
+  "user": "parkjh",
+  "remark": "정기 재고실사 차이"
+ },
+ {
+  "date": "2026-11-10",
+  "type": "출고",
+  "item": "FL-4004",
+  "warehouse": "B",
+  "location": "B-05-03",
+  "qty": -7,
+  "refNo": "OB2611100006",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-10",
+  "type": "출고",
+  "item": "TR-9001",
+  "warehouse": "D",
+  "location": "D-03-04",
+  "qty": -5,
+  "refNo": "OB2611100005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-10",
+  "type": "출고",
+  "item": "TL-4003",
+  "warehouse": "B",
+  "location": "B-03-01",
+  "qty": -66,
+  "refNo": "OB2611100004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-10",
+  "type": "출고",
+  "item": "WB-8002",
+  "warehouse": "A",
+  "location": "A-02-03",
+  "qty": -49,
+  "refNo": "OB2611100003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-10",
+  "type": "출고",
+  "item": "HL-4002",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": -5,
+  "refNo": "OB2611100001",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-10",
+  "type": "입고",
+  "item": "TR-9002",
+  "warehouse": "D",
+  "location": "D-01-02",
+  "qty": 40,
+  "refNo": "IN2611100005",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-10",
+  "type": "입고",
+  "item": "RD-6001",
+  "warehouse": "C",
+  "location": "C-04-03",
+  "qty": 20,
+  "refNo": "IN2611100004",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-10",
+  "type": "입고",
+  "item": "EO-7001",
+  "warehouse": "E",
+  "location": "E-02-01",
+  "qty": 150,
+  "refNo": "IN2611100003",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-10",
+  "type": "입고",
+  "item": "PS-7005",
+  "warehouse": "E",
+  "location": "E-01-02",
+  "qty": 50,
+  "refNo": "IN2611100002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-10",
+  "type": "입고",
+  "item": "PS-7005",
+  "warehouse": "E",
+  "location": "E-02-04",
+  "qty": 86,
+  "refNo": "IN2611100001",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "출고",
+  "item": "CF-2003",
+  "warehouse": "B",
+  "location": "B-02-02",
+  "qty": -36,
+  "refNo": "OB2611090006",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "출고",
+  "item": "BP-1002",
+  "warehouse": "A",
+  "location": "A-01-01",
+  "qty": -43,
+  "refNo": "OB2611090005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "출고",
+  "item": "CB-8005",
+  "warehouse": "B",
+  "location": "B-01-03",
+  "qty": -28,
+  "refNo": "OB2611090004",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "출고",
+  "item": "WN-9005",
+  "warehouse": "D",
+  "location": "D-02-02",
+  "qty": -93,
+  "refNo": "OB2611090003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "출고",
+  "item": "HL-4002",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": -2,
+  "refNo": "OB2611090002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "출고",
+  "item": "WN-9005",
+  "warehouse": "D",
+  "location": "D-02-02",
+  "qty": -60,
+  "refNo": "OB2611090001",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "입고",
+  "item": "CF-6004",
+  "warehouse": "C",
+  "location": "C-04-01",
+  "qty": 20,
+  "refNo": "IN2611090008",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "입고",
+  "item": "TS-5006",
+  "warehouse": "A",
+  "location": "A-06-01",
+  "qty": 60,
+  "refNo": "IN2611090007",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "입고",
+  "item": "FL-4004",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": 120,
+  "refNo": "IN2611090006",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "입고",
+  "item": "BP-1001",
+  "warehouse": "A",
+  "location": "A-05-01",
+  "qty": 200,
+  "refNo": "IN2611090005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "입고",
+  "item": "BT-3001",
+  "warehouse": "C",
+  "location": "C-04-03",
+  "qty": 30,
+  "refNo": "IN2611090004",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "입고",
+  "item": "BS-1005",
+  "warehouse": "A",
+  "location": "A-01-01",
+  "qty": 32,
+  "refNo": "IN2611090003",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "입고",
+  "item": "GR-7006",
+  "warehouse": "E",
+  "location": "E-06-02",
+  "qty": 50,
+  "refNo": "IN2611090002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "입고",
+  "item": "AL-3005",
+  "warehouse": "C",
+  "location": "C-02-02",
+  "qty": 10,
+  "refNo": "IN2611090001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-08",
+  "type": "조정",
+  "item": "CV-5008",
+  "warehouse": "C",
+  "location": "C-05-01",
+  "qty": -2,
+  "refNo": "AJ261108-13",
+  "user": "parkjh",
+  "remark": "정기 재고실사 차이"
+ },
+ {
+  "date": "2026-11-07",
+  "type": "출고",
+  "item": "AF-2002",
+  "warehouse": "B",
+  "location": "B-03-02",
+  "qty": -59,
+  "refNo": "OB2611070002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-07",
+  "type": "출고",
+  "item": "TS-5006",
+  "warehouse": "A",
+  "location": "A-02-03",
+  "qty": -18,
+  "refNo": "OB2611070001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-07",
+  "type": "입고",
+  "item": "TB-5001",
+  "warehouse": "A",
+  "location": "A-06-04",
+  "qty": 38,
+  "refNo": "IN2611070003",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-07",
+  "type": "입고",
+  "item": "BF-1004",
+  "warehouse": "E",
+  "location": "E-06-01",
+  "qty": 70,
+  "refNo": "IN2611070002",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-07",
+  "type": "입고",
+  "item": "HL-4001",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": 270,
+  "refNo": "IN2611070001",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-07",
+  "type": "조정",
+  "item": "SM-3006",
+  "warehouse": "C",
+  "location": "C-02-03",
+  "qty": -3,
+  "refNo": "AJ261107-05",
+  "user": "parkjh",
+  "remark": "정기 재고실사 차이"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "출고",
+  "item": "SP-3003",
+  "warehouse": "B",
+  "location": "B-05-03",
+  "qty": -99,
+  "refNo": "OB2611060008",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "출고",
+  "item": "OF-2001",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": -42,
+  "refNo": "OB2611060006",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "출고",
+  "item": "CF-2003",
+  "warehouse": "B",
+  "location": "B-02-02",
+  "qty": -56,
+  "refNo": "OB2611060005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "출고",
+  "item": "AT-7003",
+  "warehouse": "E",
+  "location": "E-04-01",
+  "qty": -24,
+  "refNo": "OB2611060003",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "출고",
+  "item": "WB-8002",
+  "warehouse": "A",
+  "location": "A-02-03",
+  "qty": -6,
+  "refNo": "OB2611060002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "출고",
+  "item": "AL-3005",
+  "warehouse": "C",
+  "location": "C-04-04",
+  "qty": -2,
+  "refNo": "OB2611060001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "입고",
+  "item": "FF-2004",
+  "warehouse": "B",
+  "location": "B-05-03",
+  "qty": 120,
+  "refNo": "IN2611060005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "입고",
+  "item": "BT-3002",
+  "warehouse": "C",
+  "location": "C-01-04",
+  "qty": 8,
+  "refNo": "IN2611060004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "입고",
+  "item": "WP-5003",
+  "warehouse": "A",
+  "location": "A-04-03",
+  "qty": 30,
+  "refNo": "IN2611060003",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "입고",
+  "item": "WN-9005",
+  "warehouse": "D",
+  "location": "D-06-03",
+  "qty": 240,
+  "refNo": "IN2611060002",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "입고",
+  "item": "TV-9004",
+  "warehouse": "D",
+  "location": "D-06-04",
+  "qty": 159,
+  "refNo": "IN2611060001",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "조정",
+  "item": "HL-4001",
+  "warehouse": "D",
+  "location": "D-01-03",
+  "qty": 1,
+  "refNo": "AJ261106-18",
+  "user": "parkjh",
+  "remark": "정기 재고실사 차이"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "조정",
+  "item": "WB-8001",
+  "warehouse": "A",
+  "location": "A-04-02",
+  "qty": -2,
+  "refNo": "AJ261106-15",
+  "user": "parkjh",
+  "remark": "정기 재고실사 차이"
+ },
+ {
+  "date": "2026-11-05",
+  "type": "출고",
+  "item": "AT-7003",
+  "warehouse": "E",
+  "location": "E-04-01",
+  "qty": -15,
+  "refNo": "OB2611050008",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-05",
+  "type": "출고",
+  "item": "AL-3005",
+  "warehouse": "C",
+  "location": "C-04-04",
+  "qty": -4,
+  "refNo": "OB2611050007",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-05",
+  "type": "출고",
+  "item": "BJ-5009",
+  "warehouse": "A",
+  "location": "A-04-03",
+  "qty": -9,
+  "refNo": "OB2611050006",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-05",
+  "type": "출고",
+  "item": "GR-7006",
+  "warehouse": "E",
+  "location": "E-04-02",
+  "qty": -8,
+  "refNo": "OB2611050004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-05",
+  "type": "출고",
+  "item": "AF-2002",
+  "warehouse": "B",
+  "location": "B-03-02",
+  "qty": -86,
+  "refNo": "OB2611050003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-05",
+  "type": "출고",
+  "item": "AL-3005",
+  "warehouse": "C",
+  "location": "C-04-04",
+  "qty": -4,
+  "refNo": "OB2611050002",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-05",
+  "type": "출고",
+  "item": "BJ-5009",
+  "warehouse": "A",
+  "location": "A-04-03",
+  "qty": -12,
+  "refNo": "OB2611050001",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-05",
+  "type": "입고",
+  "item": "BP-1001",
+  "warehouse": "A",
+  "location": "A-02-04",
+  "qty": 220,
+  "refNo": "IN2611050006",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-05",
+  "type": "입고",
+  "item": "BS-1005",
+  "warehouse": "A",
+  "location": "A-06-03",
+  "qty": 60,
+  "refNo": "IN2611050005",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-05",
+  "type": "입고",
+  "item": "PS-7005",
+  "warehouse": "E",
+  "location": "E-03-01",
+  "qty": 19,
+  "refNo": "IN2611050004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-05",
+  "type": "입고",
+  "item": "WB-8002",
+  "warehouse": "A",
+  "location": "A-05-02",
+  "qty": 144,
+  "refNo": "IN2611050003",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-05",
+  "type": "입고",
+  "item": "WP-5003",
+  "warehouse": "A",
+  "location": "A-02-02",
+  "qty": 30,
+  "refNo": "IN2611050002",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-05",
+  "type": "입고",
+  "item": "EO-7001",
+  "warehouse": "E",
+  "location": "E-03-02",
+  "qty": 240,
+  "refNo": "IN2611050001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "출고",
+  "item": "HL-4002",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": -19,
+  "refNo": "OB2611040009",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "출고",
+  "item": "CB-8005",
+  "warehouse": "B",
+  "location": "B-01-03",
+  "qty": -73,
+  "refNo": "OB2611040008",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "출고",
+  "item": "AL-3005",
+  "warehouse": "C",
+  "location": "C-04-04",
+  "qty": -1,
+  "refNo": "OB2611040007",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "출고",
+  "item": "EO-7002",
+  "warehouse": "E",
+  "location": "E-02-02",
+  "qty": -31,
+  "refNo": "OB2611040006",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "출고",
+  "item": "AF-2002",
+  "warehouse": "B",
+  "location": "B-03-02",
+  "qty": -50,
+  "refNo": "OB2611040005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "출고",
+  "item": "AF-2002",
+  "warehouse": "B",
+  "location": "B-03-02",
+  "qty": -89,
+  "refNo": "OB2611040004",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "출고",
+  "item": "PS-7005",
+  "warehouse": "E",
+  "location": "E-04-01",
+  "qty": -7,
+  "refNo": "OB2611040003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "출고",
+  "item": "PS-7005",
+  "warehouse": "E",
+  "location": "E-04-01",
+  "qty": -3,
+  "refNo": "OB2611040002",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "출고",
+  "item": "WN-9005",
+  "warehouse": "D",
+  "location": "D-02-02",
+  "qty": -76,
+  "refNo": "OB2611040001",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "입고",
+  "item": "EO-7002",
+  "warehouse": "E",
+  "location": "E-02-01",
+  "qty": 110,
+  "refNo": "IN2611040003",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "입고",
+  "item": "TR-9003",
+  "warehouse": "D",
+  "location": "D-03-01",
+  "qty": 50,
+  "refNo": "IN2611040002",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "입고",
+  "item": "CV-5008",
+  "warehouse": "C",
+  "location": "C-05-01",
+  "qty": 10,
+  "refNo": "IN2611040001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "조정",
+  "item": "BS-1005",
+  "warehouse": "A",
+  "location": "A-05-03",
+  "qty": 2,
+  "refNo": "AJ261104-28",
+  "user": "parkjh",
+  "remark": "정기 재고실사 차이"
+ },
+ {
+  "date": "2026-11-04",
+  "type": "조정",
+  "item": "EM-5004",
+  "warehouse": "C",
+  "location": "C-03-02",
+  "qty": 5,
+  "refNo": "AJ261104-27",
+  "user": "parkjh",
+  "remark": "정기 재고실사 차이"
+ },
+ {
+  "date": "2026-11-03",
+  "type": "출고",
+  "item": "BT-3001",
+  "warehouse": "C",
+  "location": "C-04-04",
+  "qty": -4,
+  "refNo": "OB2611030008",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-03",
+  "type": "출고",
+  "item": "FS-8004",
+  "warehouse": "B",
+  "location": "B-02-01",
+  "qty": -11,
+  "refNo": "OB2611030007",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-03",
+  "type": "출고",
+  "item": "WP-5003",
+  "warehouse": "A",
+  "location": "A-03-03",
+  "qty": -4,
+  "refNo": "OB2611030006",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-03",
+  "type": "출고",
+  "item": "EM-5004",
+  "warehouse": "C",
+  "location": "C-03-02",
+  "qty": -11,
+  "refNo": "OB2611030005",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-03",
+  "type": "출고",
+  "item": "SB-5002",
+  "warehouse": "A",
+  "location": "A-04-02",
+  "qty": -9,
+  "refNo": "OB2611030004",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-03",
+  "type": "출고",
+  "item": "SB-5002",
+  "warehouse": "A",
+  "location": "A-04-02",
+  "qty": -22,
+  "refNo": "OB2611030003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-03",
+  "type": "출고",
+  "item": "BP-1001",
+  "warehouse": "A",
+  "location": "A-04-04",
+  "qty": -63,
+  "refNo": "OB2611030002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-03",
+  "type": "출고",
+  "item": "FL-4004",
+  "warehouse": "B",
+  "location": "B-05-03",
+  "qty": -25,
+  "refNo": "OB2611030001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-03",
+  "type": "입고",
+  "item": "TV-9004",
+  "warehouse": "D",
+  "location": "D-03-02",
+  "qty": 320,
+  "refNo": "IN2611030005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-03",
+  "type": "입고",
+  "item": "HL-4001",
+  "warehouse": "B",
+  "location": "B-03-03",
+  "qty": 290,
+  "refNo": "IN2611030004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-03",
+  "type": "입고",
+  "item": "SB-5002",
+  "warehouse": "A",
+  "location": "A-03-01",
+  "qty": 110,
+  "refNo": "IN2611030003",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-11-03",
+  "type": "입고",
+  "item": "OF-2001",
+  "warehouse": "B",
+  "location": "B-06-01",
+  "qty": 390,
+  "refNo": "IN2611030002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-03",
+  "type": "입고",
+  "item": "FS-8004",
+  "warehouse": "B",
+  "location": "B-03-01",
+  "qty": 110,
+  "refNo": "IN2611030001",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-02",
+  "type": "출고",
+  "item": "RW-8003",
+  "warehouse": "A",
+  "location": "A-01-01",
+  "qty": -19,
+  "refNo": "OB2611020007",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-02",
+  "type": "출고",
+  "item": "CB-8005",
+  "warehouse": "B",
+  "location": "B-01-03",
+  "qty": -34,
+  "refNo": "OB2611020006",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-02",
+  "type": "출고",
+  "item": "SP-3003",
+  "warehouse": "B",
+  "location": "B-05-03",
+  "qty": -167,
+  "refNo": "OB2611020005",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-11-02",
+  "type": "출고",
+  "item": "OF-2001",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": -82,
+  "refNo": "OB2611020004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-02",
+  "type": "출고",
+  "item": "PS-7005",
+  "warehouse": "E",
+  "location": "E-04-01",
+  "qty": -6,
+  "refNo": "OB2611020003",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-02",
+  "type": "출고",
+  "item": "CV-5008",
+  "warehouse": "C",
+  "location": "C-01-03",
+  "qty": -1,
+  "refNo": "OB2611020002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-02",
+  "type": "출고",
+  "item": "RD-6001",
+  "warehouse": "C",
+  "location": "C-01-03",
+  "qty": -3,
+  "refNo": "OB2611020001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-02",
+  "type": "입고",
+  "item": "FF-2004",
+  "warehouse": "B",
+  "location": "B-02-04",
+  "qty": 90,
+  "refNo": "IN2611020003",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-11-02",
+  "type": "입고",
+  "item": "CF-2003",
+  "warehouse": "B",
+  "location": "B-06-02",
+  "qty": 250,
+  "refNo": "IN2611020002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-11-02",
+  "type": "입고",
+  "item": "SP-3003",
+  "warehouse": "B",
+  "location": "B-04-03",
+  "qty": 540,
+  "refNo": "IN2611020001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-10-31",
+  "type": "출고",
+  "item": "BJ-5009",
+  "warehouse": "A",
+  "location": "A-04-03",
+  "qty": -11,
+  "refNo": "OB2610310002",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-10-31",
+  "type": "출고",
+  "item": "CF-2003",
+  "warehouse": "B",
+  "location": "B-02-02",
+  "qty": -84,
+  "refNo": "OB2610310001",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-10-31",
+  "type": "이동",
+  "item": "TR-9002",
+  "warehouse": "D",
+  "location": "D-01-02 → D-04-03",
+  "qty": 24,
+  "refNo": "MV261031-25",
+  "user": "parkjh"
+ },
+ {
+  "date": "2026-10-31",
+  "type": "입고",
+  "item": "SA-5007",
+  "warehouse": "C",
+  "location": "C-02-03",
+  "qty": 18,
+  "refNo": "IN2610310004",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-10-31",
+  "type": "입고",
+  "item": "TR-9003",
+  "warehouse": "D",
+  "location": "D-03-01",
+  "qty": 60,
+  "refNo": "IN2610310003",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-10-31",
+  "type": "입고",
+  "item": "HL-4001",
+  "warehouse": "B",
+  "location": "B-01-04",
+  "qty": 290,
+  "refNo": "IN2610310002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-10-31",
+  "type": "입고",
+  "item": "BD-1003",
+  "warehouse": "C",
+  "location": "C-06-04",
+  "qty": 60,
+  "refNo": "IN2610310001",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-10-30",
+  "type": "출고",
+  "item": "BT-3002",
+  "warehouse": "C",
+  "location": "C-04-01",
+  "qty": -6,
+  "refNo": "OB2610300007",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-10-30",
+  "type": "출고",
+  "item": "HL-4002",
+  "warehouse": "B",
+  "location": "B-04-02",
+  "qty": -12,
+  "refNo": "OB2610300006",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-10-30",
+  "type": "출고",
+  "item": "SM-3006",
+  "warehouse": "C",
+  "location": "C-02-04",
+  "qty": -1,
+  "refNo": "OB2610300005",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-10-30",
+  "type": "출고",
+  "item": "WF-7004",
+  "warehouse": "E",
+  "location": "E-02-03",
+  "qty": -95,
+  "refNo": "OB2610300004",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-10-30",
+  "type": "출고",
+  "item": "RW-8003",
+  "warehouse": "A",
+  "location": "A-01-01",
+  "qty": -10,
+  "refNo": "OB2610300003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-10-30",
+  "type": "출고",
+  "item": "BF-1004",
+  "warehouse": "E",
+  "location": "E-04-03",
+  "qty": -34,
+  "refNo": "OB2610300002",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-10-30",
+  "type": "출고",
+  "item": "WF-7004",
+  "warehouse": "E",
+  "location": "E-02-03",
+  "qty": -82,
+  "refNo": "OB2610300001",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-10-30",
+  "type": "입고",
+  "item": "BS-1005",
+  "warehouse": "A",
+  "location": "A-02-04",
+  "qty": 30,
+  "refNo": "IN2610300004",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-10-30",
+  "type": "입고",
+  "item": "BF-1004",
+  "warehouse": "E",
+  "location": "E-06-01",
+  "qty": 70,
+  "refNo": "IN2610300003",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-10-30",
+  "type": "입고",
+  "item": "CF-2003",
+  "warehouse": "B",
+  "location": "B-01-04",
+  "qty": 290,
+  "refNo": "IN2610300002",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-10-30",
+  "type": "입고",
+  "item": "WB-8001",
+  "warehouse": "A",
+  "location": "A-06-02",
+  "qty": 150,
+  "refNo": "IN2610300001",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "출고",
+  "item": "WF-7004",
+  "warehouse": "E",
+  "location": "E-02-03",
+  "qty": -118,
+  "refNo": "OB2610290010",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "출고",
+  "item": "IC-3004",
+  "warehouse": "B",
+  "location": "B-01-01",
+  "qty": -29,
+  "refNo": "OB2610290009",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "출고",
+  "item": "BJ-5009",
+  "warehouse": "A",
+  "location": "A-04-03",
+  "qty": -8,
+  "refNo": "OB2610290008",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "출고",
+  "item": "BP-1001",
+  "warehouse": "A",
+  "location": "A-04-04",
+  "qty": -28,
+  "refNo": "OB2610290007",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "출고",
+  "item": "SM-3006",
+  "warehouse": "C",
+  "location": "C-02-04",
+  "qty": -2,
+  "refNo": "OB2610290006",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "출고",
+  "item": "TR-9003",
+  "warehouse": "D",
+  "location": "D-03-01",
+  "qty": -7,
+  "refNo": "OB2610290005",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "출고",
+  "item": "AL-3005",
+  "warehouse": "C",
+  "location": "C-04-04",
+  "qty": -2,
+  "refNo": "OB2610290004",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "출고",
+  "item": "SP-3003",
+  "warehouse": "B",
+  "location": "B-05-03",
+  "qty": -45,
+  "refNo": "OB2610290003",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "출고",
+  "item": "WP-5003",
+  "warehouse": "A",
+  "location": "A-03-03",
+  "qty": -8,
+  "refNo": "OB2610290002",
+  "user": "choiyj"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "출고",
+  "item": "SP-3003",
+  "warehouse": "B",
+  "location": "B-05-03",
+  "qty": -115,
+  "refNo": "OB2610290001",
+  "user": "kimms"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "입고",
+  "item": "FF-2004",
+  "warehouse": "B",
+  "location": "B-03-03",
+  "qty": 45,
+  "refNo": "IN2610290007",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "입고",
+  "item": "WN-9005",
+  "warehouse": "D",
+  "location": "D-02-01",
+  "qty": 470,
+  "refNo": "IN2610290006",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "입고",
+  "item": "AT-7003",
+  "warehouse": "E",
+  "location": "E-02-03",
+  "qty": 220,
+  "refNo": "IN2610290005",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "입고",
+  "item": "CB-8005",
+  "warehouse": "B",
+  "location": "B-02-03",
+  "qty": 210,
+  "refNo": "IN2610290004",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "입고",
+  "item": "OF-2001",
+  "warehouse": "B",
+  "location": "B-01-04",
+  "qty": 166,
+  "refNo": "IN2610290003",
+  "user": "leesy"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "입고",
+  "item": "RH-6003",
+  "warehouse": "A",
+  "location": "A-05-01",
+  "qty": 70,
+  "refNo": "IN2610290002",
+  "user": "yoonjw"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "입고",
+  "item": "GK-5005",
+  "warehouse": "A",
+  "location": "A-05-04",
+  "qty": 40,
+  "refNo": "IN2610290001",
+  "user": "kimms"
+ }
+]
