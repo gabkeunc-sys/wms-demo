@@ -144,3 +144,45 @@ html[data-device=phone-landscape] .flyer{grid-template-columns:minmax(0,1fr) min
 html[data-device=phone-landscape] .mast h1{font-size:clamp(42px,7vw,70px)}
 html[data-device=tablet-portrait] .flyer{grid-template-columns:43% 57%}
 html[data-device=tablet-portrait] .mast h1{font-size:clamp(58px,9vw,98px)}
+/* The playable stage keeps its native camera ratio on each device. */
+html[data-device] body[data-page=game] .layout{aspect-ratio:auto;max-width:100%;align-items:stretch;border:0;box-shadow:none;background:#151e31;grid-template-rows:auto}
+body[data-page=game] .top{justify-content:flex-start;background:#172034;border:0;border-bottom:4px solid #ffd53a;padding:9px 2px;margin-bottom:0}
+body[data-page=game] .top::before{display:none}body[data-page=game] .top h1{color:#fff2cd;background:none;font-size:clamp(23px,3.3vw,40px)}body[data-page=game] .time{color:#ffdb42;background:#0a1021;border:1px solid #4a5562}
+html[data-device] body[data-page=game] .scene{display:flex;flex-direction:column;background:#1a2538}
+html[data-device] body[data-page=game] .art{aspect-ratio:288/184;flex:none;width:100%;background:#1a2538}
+body[data-page=game] .panel{position:relative;align-self:stretch;align-content:center;padding:clamp(14px,2vw,32px);border:0;background:#1c293b;color:#fff2d4}
+body[data-page=game] .panel h2{font-weight:950;line-height:1.18}
+body[data-page=game] .stagebar{background:#0f2630;color:#7af1d2}.stagebar b{color:#ffdc48}
+body[data-page=game] .routeNav{justify-content:center;margin:6px auto}.routeNav a{flex:0 1 170px}
+body[data-page=game] .dueStrip{display:grid;grid-template-columns:repeat(4,1fr);padding:7px 3px;background:#101d2b;color:#fff2cb}
+body[data-page=game] .dueStrip span{display:grid;justify-items:center;font:700 13px/1.45 monospace}
+body[data-page=game] .dueStrip b{background:none;color:var(--c);font:800 clamp(10px,1.1vw,14px)/1.5 system-ui;white-space:nowrap}
+body[data-page=game] .radio{min-height:0;color:#d5ede6;background:#19313b;padding:9px 12px;border:none}
+.briefArt{display:none;width:100%;height:auto}
+body[data-phase="0"] .briefArt,body[data-phase="4"] .briefArt{display:block}
+body:is([data-phase="0"],[data-phase="4"]) .scene :is(.art,.radio,.dueStrip,.stagebar){display:none!important}
+body[data-page=game] .mapTarget{border:2px solid var(--tint);border-radius:3px;background:transparent;box-shadow:0 0 0 1px #152035}
+body[data-page=game] .mapTarget.parcel{background:linear-gradient(90deg,transparent 42%,#ffe5ab 42% 58%,transparent 58%),var(--tint)}
+.targetDetail{position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#101b2d;color:#fff3d1;font:800 clamp(10px,1.2vw,14px)/1.35 system-ui;white-space:nowrap;padding:1px 4px;border-bottom:2px solid var(--tint)}
+.scenePortrait{display:none}
+body:is([data-phase="1"],[data-phase="2"],[data-phase="3"]) .scenePortrait{display:block;width:min(38%,125px);aspect-ratio:1/2;float:left;margin:0 15px 9px 0;background-image:url(shift-scenes.webp);background-size:300% 100%;image-rendering:pixelated}
+body[data-phase="2"] .scenePortrait{background-position:50% 0}body[data-phase="3"] .scenePortrait{background-position:100% 0}
+#extra{clear:both}
+html[data-device=phone-portrait] body[data-page=game] .layout{grid-template-columns:1fr}
+html[data-device=phone-portrait] .scenePortrait{width:50px!important;margin-right:12px!important}
+html[data-device=phone-landscape] body[data-page=game] .layout{grid-template-columns:1.45fr 1fr}
+html[data-device=tablet-portrait] body[data-page=game] .layout{grid-template-columns:1fr}
+body[data-page=index] .titleScreen{display:grid;align-items:center;min-height:min(76svh,760px);padding-block:12px}
+.titleArena{position:relative;isolation:isolate;display:grid;align-content:center;justify-items:center;gap:clamp(18px,4vh,45px);min-height:min(69svh,660px);overflow:hidden;border:3px solid #15182e;background:radial-gradient(ellipse at 50% 51%,#703443 0,#31213f 36%,#121933 68%,#0c1327 100%);box-shadow:inset 0 0 0 2px #61516a,0 4px #e44528}
+.rays{position:absolute;inset:0;z-index:-1;background:repeating-conic-gradient(from 9deg at 50% 50%,transparent 0 14deg,#ff7d3d22 14deg 15deg,transparent 15deg 22deg);mask-image:radial-gradient(ellipse,#000 20%,transparent 85%)}
+.titleArena h1{margin:0;width:min(89%,910px);animation:logo-arrive .48s cubic-bezier(.2,.9,.3,1) both}
+.titleArena h1 img{display:block;width:100%;height:auto;max-height:48svh;object-fit:contain;filter:drop-shadow(0 5px 0 #080e20)}
+.pressStart{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 clamp(18px,2.5vw,30px)/1.2 ui-monospace,monospace;letter-spacing:.08em;color:#ffe366;min-height:48px;padding:5px 15px;text-shadow:2px 2px #88391f}.pressStart small{font:700 13px system-ui;color:#ffedcd}.pressStart span{animation:title-pointer 1.1s steps(2,end) infinite}
+.pressStart:hover,.pressStart:focus-visible{background:#ffe366;color:#142039;text-shadow:none}.pressStart:is(:hover,:focus-visible) small{color:inherit}
+@keyframes logo-arrive{from{transform:translateY(-16px) scale(.76);opacity:.1}to{transform:none;opacity:1}}
+@keyframes title-pointer{50%{opacity:.45}}
+html[data-device=phone-portrait] .titleArena{min-height:59svh}
+html[data-device=phone-landscape] body[data-page=index] .titleScreen,html[data-device=phone-landscape] .titleArena{min-height:0}
+html[data-device=phone-landscape] .titleArena{padding:10px;gap:3px}
+html[data-device=phone-landscape] .titleArena img{max-height:44svh}
+@media(prefers-reduced-motion:reduce){.titleArena h1,.pressStart span{animation:none}}

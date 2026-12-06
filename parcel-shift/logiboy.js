@@ -59,7 +59,7 @@ function configureMission(){
  orders.forEach((order,i)=>{order.limit=missions[mission].limits[i]});
  orders[1].item=mission==='bouquet'?'행사 화환':mission==='market'?'야시장 장식':'리본 세트';
  if($('missionTitle'))$('missionTitle').textContent=missions[mission].title;
- if($('deadlines')){const strip=$('deadlines');strip.replaceChildren();for(const o of orders){const cell=el('span',''),tag=el('b',o.id);cell.title=o.name+' 마감 '+fmt(o.limit);cell.style.setProperty('--c',o.color);cell.append(tag,document.createTextNode(fmt(o.limit)));strip.append(cell)}}
+ if($('deadlines')){const strip=$('deadlines');strip.replaceChildren();for(const o of orders){const cell=el('span',''),tag=el('b',o.id+' '+o.name);cell.title=o.name+' 마감 '+fmt(o.limit);cell.style.setProperty('--c',o.color);cell.append(tag,document.createTextNode(fmt(o.limit)));strip.append(cell)}}
 }
 function extraHandling(){return mission==='bouquet'&&picked.includes(1)?2:0}
 const dock=[0,1],dist=(a,b)=>Math.abs(a[0]-b[0])+Math.abs(a[1]-b[1]),fmt=m=>(18+Math.floor(m/60))+':'+String(m%60).padStart(2,'0');
@@ -76,15 +76,15 @@ function deliver(i){let {road,blocks}=cost(i);mins+=road+blocks*2+1;drive+=road;
 function ontime(){return drops.filter(x=>x.at<=orders[x.i].limit).length}
 function el(tag,txt,cls){const e=document.createElement(tag);if(cls)e.className=cls;e.textContent=txt;return e}
 function btn(txt,fn){const b=el('button',txt,'primary');b.onclick=fn;$('extra').append(b)}
-function choices(){orders.forEach((o,i)=>{let locked=phase===1?picked.includes(i):phase===2?loads.includes(i):!stack.includes(i);const b=el('button','','choice');b.disabled=locked;const tag=el('span',o.id,'tag');tag.style.setProperty('--c',o.color);b.append(tag,el('span',o.name),el('small',locked?'완료':phase===1?'이동 '+dist(where,o.s)+'분'+(extraHandling()?' · 점검 2분':''):phase===2?'상차 1분':'주행 '+cost(i).road+' · 재취급 '+cost(i).blocks*2+'분'));b.onclick=()=>[null,pick,load,deliver][phase](i);$('actions').append(b)})}
 function render(){
+ document.body.dataset.phase=phase;
  try{sessionStorage.setItem('logiboy.run',JSON.stringify({phase,mins,picked,stack,loads,drops,where,walk,reshuffle,drive,msg,prior,runId,lastGame,player,mission,handling}))}catch{}
  $('hudPlayer').textContent=player||'참가 대기';
 const names=['저녁 출고조','창고 피킹','탑차 상차','동네 배송','운행 결산'];
 $('place').textContent=['문래 공동물류센터','문래 공동물류센터','2번 상차 도크','서남권 배송 지도','서남권 배송 지도'][phase];$('progress').textContent=names[phase];$('clock').textContent=fmt(mins);$('chapter').textContent=['EVENING SHIFT','01 / PICK','02 / LOAD','03 / DELIVER','SHIFT REPORT'][phase];
-$('heading').textContent=['오늘의 출고를 맡아주세요','어느 선반부터 갈까요?','안쪽부터 차곡차곡','다음 배송처는 어디인가요?',ontime()===4?'네 곳 모두 정시 도착!':'오늘의 배송을 마쳤습니다'][phase];
+$('heading').textContent=['배송 임무 선택','선반을 눌러 피킹하세요','실을 상자를 고르세요','다음 배송지를 고르세요',ontime()===4?'네 곳 모두 정시 도착!':'오늘의 배송을 마쳤습니다'][phase];
 $('hint').textContent=['책방 마감은 18시 33분. 창고 동선을 줄이고, 먼저 내릴 상자의 자리를 확보하세요. 선택할 때만 시간이 흐릅니다.','네 주문을 모아 출고장으로 돌아오세요. 선반 사이 이동 시간과 주문당 피킹 1분이 누적됩니다.','먼저 실은 상자는 안쪽에 놓입니다. 배송처 마감을 보고 상자를 실을 순서를 정하세요.','앞을 막는 상자 한 개를 내렸다 다시 싣는 데 2분, 주문 인계에 1분이 걸립니다.','주문 전표에서 약속 시각과 실제 도착 시각을 비교하세요.'][phase];
-$('actions').replaceChildren();$('extra').replaceChildren();if(phase===0){$('hint').textContent=missions[mission].brief;makeNameForm()}else if(phase===4){$('extra').append(el('p',player+' · '+points(ontime(),mins)+'점','stat'),el('p','정시 '+ontime()+'/4건 · 총 '+mins+'분','stat'),el('p','카트 이동 '+walk+'분'+(handling?' · 고정끈 점검 '+handling+'분':'')+' · 피킹 4분 · 상차 4분 · 주행 '+drive+'분 · 재취급 '+reshuffle+'분 · 인계 4분','note'));if(prior)$('extra').append(el('p','직전 근무  정시 '+prior.on+'/4건 · '+prior.mins+'분','note'));btn('다음 임무로 출동',()=>{const ids=Object.keys(missions);mission=ids[(ids.indexOf(mission)+1)%ids.length];reset();configureMission();render()});btn('같은 임무 다시 도전',start);const sw=el('button','플레이어 변경','switchPlayer');sw.onclick=()=>{reset();render();$('playerName').focus();$('playerName').select()};$('extra').append(sw)}else{choices();if(phase===1&&picked.length===4)btn('출고장 복귀 · '+dist(where,dock)+'분',toDock);if(phase===2&&loads.length===4)btn('탑차 출발',depart)}
+$('extra').replaceChildren();if(phase===0){$('hint').textContent=missions[mission].brief;makeNameForm()}else if(phase===4){$('extra').append(el('p',player+' · '+points(ontime(),mins)+'점','stat'),el('p','정시 '+ontime()+'/4건 · 총 '+mins+'분','stat'),el('p','카트 이동 '+walk+'분'+(handling?' · 고정끈 점검 '+handling+'분':'')+' · 피킹 4분 · 상차 4분 · 주행 '+drive+'분 · 재취급 '+reshuffle+'분 · 인계 4분','note'));if(prior)$('extra').append(el('p','직전 근무  정시 '+prior.on+'/4건 · '+prior.mins+'분','note'));btn('다음 임무로 출동',()=>{const ids=Object.keys(missions);mission=ids[(ids.indexOf(mission)+1)%ids.length];reset();configureMission();render()});btn('같은 임무 다시 도전',start);const sw=el('button','플레이어 변경','switchPlayer');sw.onclick=()=>{reset();render();$('playerName').focus();$('playerName').select()};$('extra').append(sw)}else{if(phase===1&&picked.length===4)btn('출고장 복귀 · '+dist(where,dock)+'분',toDock);if(phase===2&&loads.length===4)btn('탑차 출발',depart)}
 if(phase===1&&mission==='bouquet')$('hint').textContent+=' 화환을 실은 뒤에는 피킹마다 2분이 추가됩니다.';
  if(phase===3&&mission==='market')$('hint').textContent+=' 표시된 주행 시간에는 권역 횡단 5분이 포함됩니다.';
  $('radio').textContent=phase===0?'18시 출고조 · 오늘 맡을 배송 임무를 선택하세요.':msg;draw();mapControls()}
@@ -105,24 +105,25 @@ function skyline(){for(const [i,c] of ['#3b365d','#625075','#a8687d','#e59a7a'].
  rect(225,4,14,12,gold);rect(228,2,8,16,gold);
  for(let i=0;i<24;i++){let x=i*13-4,h=4+i*7%15;rect(x,29-h,11,h,purple);for(let j=0;j<h-2;j+=5)rect(x+2,27-h+j,2,1,orange)}
  rect(0,28,288,4,black)}
-function warehouse(){rect(0,0,288,184,night);for(let y=31;y<184;y+=12)for(let x=(y%2)*6;x<288;x+=18){rect(x,y,17,11,'#34364e');rect(x+1,y+10,16,1,'#3e4359')}
- rect(0,0,288,32,'#393b55');for(let x=6;x<286;x+=34){rect(x,3,29,17,black);rect(x+2,5,25,12,steel);rect(x+3,6,10,7,ice);rect(x+15,6,10,7,'#8ab2c9');rect(x+1,19,27,2,purple)}
+function warehouse(){rect(0,0,288,184,night);for(let y=31;y<184;y+=12)for(let x=(y%2)*6;x<288;x+=18){rect(x,y,17,11,'#264a52');rect(x+1,y+10,16,1,'#33606a')}
+ rect(0,0,288,32,'#183e50');for(let x=6;x<286;x+=34){rect(x,3,29,17,black);rect(x+2,5,25,12,steel);rect(x+3,6,10,7,ice);rect(x+15,6,10,7,'#8ab2c9');rect(x+1,19,27,2,purple)}
+ for(let x=12;x<285;x+=54){rect(x,0,2,8,black);rect(x-5,8,12,3,gold);rect(x-3,11,8,2,cream)}
  rect(0,26,288,4,black);for(let x=1;x<288;x+=17)rect(x,26,10,2,gold);
  for(const y of [86,151]){rect(10,y,266,2,'#7a725f');for(let x=12;x<280;x+=13)rect(x,y,7,1,gold)}
  rect(5,57,27,17,black);label('DOCK',8,69,teal,8)}
-function rackAt(x,y,i,done){rect(x-22,y-32,44,32,black);rect(x-20,y-30,40,28,'#464d62');
+function rackAt(x,y,i,done){rect(x-22,y-32,44,32,black);rect(x-20,y-30,40,28,'#164457');rect(x-23,y-35,46,3,orders[i].color);rect(x+20,y-30,4,34,'#102d3c');
  for(let row=0;row<2;row++){let sy=y-27+row*12;for(let k=0;k<3;k++){if(done&&row===0&&k===1)continue;crate(x-18+k*12,sy,11,9,k===1?orders[i].color:orange)}rect(x-20,sy+9,40,2,ice)}
  rect(x-21,y-33,2,34,teal);rect(x+19,y-33,2,34,teal)}
-function roadMap(){skyline();rect(0,32,288,152,'#526b6d');for(let y=34;y<184;y+=8)for(let x=3+(y%3);x<288;x+=11)rect(x,y,2,1,'#82967b');
- for(const y of [82,147]){rect(0,y-2,288,17,ice);rect(0,y,288,13,'#454459');for(let x=1;x<288;x+=13)rect(x,y+6,6,1,gold)}
- for(const x of [83,211]){rect(x-6,33,15,151,'#454459');for(let y=37;y<183;y+=12)rect(x+1,y,1,5,gold)}
+function roadMap(){skyline();rect(0,32,288,152,'#337b70');for(let y=34;y<184;y+=8)for(let x=3+(y%3);x<288;x+=11)rect(x,y,2,1,'#82967b');
+ for(const y of [82,147]){rect(0,y-2,288,17,ice);rect(0,y,288,13,'#233349');for(let x=1;x<288;x+=13)rect(x,y+6,6,1,gold)}
+ for(const x of [83,211]){rect(x-6,33,15,151,'#233349');for(let y=37;y<183;y+=12)rect(x+1,y,1,5,gold)}
  for(const x of [73,201])for(const y of [81,146])for(let k=0;k<4;k++)rect(x-4,y+k*4,4,2,cream);
  for(const x of [5,137,265])for(const y of [41,104,164])sprite('tree',x,y,{a:black,b:'#398774',c:'#77bf94',d:orange})}
 const signs=['BOOK','BLOOM','ART','CAFE'];
-function storeAt(x,y,i){const c=orders[i].color;rect(x-22,y-36,43,35,black);rect(x-20,y-32,39,29,'#b58078');rect(x-22,y-37,43,3,ice);rect(x-18,y-30,34,9,night);label(signs[i],x-14,y-23,c,8);
+function storeAt(x,y,i){const c=orders[i].color;rect(x-22,y-36,43,35,black);rect(x-20,y-32,39,29,'#ed9650');rect(x-22,y-37,43,3,ice);rect(x-18,y-30,34,9,night);label(signs[i],x-14,y-23,c,8);
  for(let k=0;k<7;k++)rect(x-21+k*6,y-19,6,5,k%2?cream:c);rect(x-17,y-13,17,10,teal);rect(x-15,y-12,2,7,ice);rect(x+3,y-14,10,13,purple);rect(x+5,y-12,6,6,ice)}
 function badge(x,y,i,done){rect(x,y,13,12,black);rect(x+1,y+1,11,9,done?teal:orders[i].color);label(orders[i].id,x+4,y+9,black,9)}
-function loading(){skyline();rect(0,32,288,100,'#4c4b64');for(let x=0;x<288;x+=12)rect(x,33,2,87,purple);rect(0,124,288,60,'#34364e');for(let x=0;x<288;x+=18)rect(x,157,10,2,gold);
+function loading(){skyline();rect(0,32,288,100,'#4c4b64');for(let x=0;x<288;x+=12)rect(x,33,2,87,purple);rect(0,124,288,60,'#264a52');for(let x=0;x<288;x+=18)rect(x,157,10,2,gold);
  rect(55,55,195,83,black);rect(57,57,191,78,ice);rect(62,62,182,65,night);rect(64,64,178,60,purple);
  for(let k=0;k<4;k++){let x=67+k*43;rect(x,85,39,36,night);if(k<stack.length){const i=stack[k];crate(x+1,88,37,32,orders[i].color);label(orders[i].id,x+14,111,black,15)}}
  rect(14,96,42,41,black);rect(17,99,36,31,teal);rect(22,88,30,15,teal);rect(26,91,23,13,ice);rect(26,93,2,10,steel);rect(14,119,7,4,gold);rect(16,136,235,6,black);
@@ -136,11 +137,11 @@ function draw(){
  const city=phase>=3;if(city){roadMap();if(mission==='market'){for(let y of [82,147]){rect(141,y-2,12,4,black);for(let j=0;j<3;j++)rect(142+j*4,y-2,2,3,gold)}label('DETOUR +5',120,126,gold,8)}}else warehouse();
  const xpos=n=>19+n*64,ypos=n=>54+n*32.5;
  for(const [i,o] of orders.entries()){const [u,v]=city?o.d:o.s,x=xpos(u),y=Math.round(ypos(v));const done=city?drops.some(d=>d.i===i):picked.includes(i);
- if(mission==='bouquet'&&i===1){rect(x+13,y-46,2,9,teal);rect(x+10,y-47,8,4,red);rect(x+12,y-49,4,8,red);rect(x+13,y-46,2,2,gold)}if(city)storeAt(x,y-4,i);else rackAt(x,y-4,i,done);badge(x-27,y-39,i,done)}
+ if(mission==='bouquet'&&i===1){rect(x+13,y-46,2,9,teal);rect(x+10,y-47,8,4,red);rect(x+12,y-49,4,8,red);rect(x+13,y-46,2,2,gold)}if(city)storeAt(x,y-4,i);else rackAt(x,y-4,i,done);if(done){rect(x-8,y-23,16,10,night);label('OK',x-6,y-15,teal,8)}badge(x-27,y-39,i,done)}
  const moving=dist(marker,where)>.02;
  if(moving){const axis=Math.abs(marker[0]-where[0])>.012?0:1;marker[axis]+=(where[axis]-marker[axis])*.18}else marker=where.slice();
- const x=xpos(marker[0]),y=ypos(marker[1]);if(city)sprite('truck',x-10,y-3,{a:black,b:cream,c:ice,d:orange,e:gold,f:steel});else{
- sprite('worker',x-9,y-8,{a:black,b:teal,c:'#f3bc91',d:orange,e:cream},1);crate(x+2,y-2,10,8,gold);rect(x+2,y+6,12,2,steel);rect(x+3,y+8,2,2,black);rect(x+11,y+8,2,2,black)}
+ const x=xpos(marker[0]),y=ypos(marker[1]);if(city)sprite('truck',x-19,y-5,{a:black,b:cream,c:ice,d:'#fd713d',e:gold,f:steel},2);else{
+ sprite('worker',x-11,y-13,{a:black,b:'#fa7738',c:'#ffc791',d:'#ffac3f',e:cream},2);crate(x+2,y-2,10,8,gold);rect(x+2,y+6,12,2,steel);rect(x+3,y+8,2,2,black);rect(x+11,y+8,2,2,black)}
  if(moving)frame=requestAnimationFrame(draw)
 }
 function mapControls(){
@@ -152,17 +153,20 @@ function mapControls(){
  if(!scale)return;
  const left=(art.clientWidth-288*scale)/2,top=(art.clientHeight-184*scale)/2;
  orders.forEach((order,i)=>{
-  const choice=$('actions').children[i];
-  if(!choice||choice.disabled)return;
+  const done=phase===1?picked.includes(i):phase===2?loads.includes(i):!stack.includes(i);
+  if(done)return;
   const loadingBay=phase===2,[u,v]=phase===3?order.d:order.s;
-  const x=loadingBay?47+i*65:19+u*64,y=loadingBay?164:34+v*32.5;
+  const x=loadingBay?47+i*65:19+u*64,y=loadingBay?154:34+v*32.5;
   const button=el('button',loadingBay?order.id:'','mapTarget');
   button.classList.toggle('parcel',loadingBay);
   button.style.setProperty('--tint',order.color);
   const width=Math.max(42,(loadingBay?33:42)*scale),height=Math.max(40,(loadingBay?22:31)*scale);
   Object.assign(button.style,{width:width+'px',height:height+'px',left:Math.max(0,Math.min(art.clientWidth-width,left+x*scale-width/2))+'px',top:Math.max(0,Math.min(art.clientHeight-height,top+y*scale-height/2))+'px'});
-  button.setAttribute('aria-label',choice.textContent);
-  button.onclick=()=>choice.click();art.append(button);
+  const road=phase===3?cost(i):null;
+  const detail=loadingBay?order.name:phase===1?'이동 '+dist(where,order.s)+'분':'주행 '+road.road+' · 재취급 '+road.blocks*2+'분';
+  button.append(el('span',detail,'targetDetail'));
+  button.setAttribute('aria-label',order.id+' '+order.name+' '+detail);
+  button.onclick=()=>[null,pick,load,deliver][phase](i);art.append(button);
  });
 }
 if(board)new ResizeObserver(mapControls).observe(board.parentElement);
