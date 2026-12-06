@@ -186,3 +186,15 @@ html[data-device=phone-landscape] body[data-page=index] .titleScreen,html[data-d
 html[data-device=phone-landscape] .titleArena{padding:10px;gap:3px}
 html[data-device=phone-landscape] .titleArena img{max-height:44svh}
 @media(prefers-reduced-motion:reduce){.titleArena h1,.pressStart span{animation:none}}
+body[data-page=poster] .flyer{background:radial-gradient(ellipse at 27% 50%,#673144 0,#30213c 43%,#12192e 83%)}
+body[data-page=poster] .mast{width:100%;padding:4%;transform:none}
+body[data-page=poster] .mast h1{line-height:0;margin:8px 0}
+body[data-page=poster] .mast h1 img{display:block;width:100%;height:auto}
+body[data-page=poster] .mast p,body[data-page=poster] .mast strong{margin-inline:auto;color:#fff0ca}
+body[data-page=poster] .mast strong{background:none;color:#ffca49}
+html[data-device=phone-portrait] body[data-page=poster] .mast{grid-template-columns:minmax(0,1fr) auto;column-gap:10px;padding:7px 10px}
+html[data-device=phone-portrait] body[data-page=poster] .mast h1{margin:0}
+.missionMark{display:block;width:clamp(100px,16vw,212px);height:auto;flex:none}
+html[data-device^=phone] .missionMark{width:clamp(68px,20vw,108px)}
+html[data-device^=phone] body[data-page=game] .top{gap:7px}
+html[data-device^=phone] body[data-page=game] .top h1{font-size:clamp(16px,4.6vw,22px);padding:0}
