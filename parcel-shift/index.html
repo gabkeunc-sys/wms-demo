@@ -72,16 +72,23 @@ html[data-device="phone-landscape"] .panel{border:0}
 <header><strong>📦 소포소포 <small>PARCEL SHIFT</small></strong><details><summary>♫ 소리 설정</summary><aside><label>배경음악<input id="musicVol" type="range" min="0" max="100" value="55"></label><label>효과음<input id="fxVol" type="range" min="0" max="100" value="72"></label></aside></details></header>
 <main data-view="game"><div class="top"><h1>문래 저녁 배송</h1><time class="time" id="clock"></time></div><div class="layout"><section class="scene"><div class="stagebar"><span id="place"></span><b id="progress"></b></div><div class="art"><canvas id="board" width="990" height="657" aria-label="주문 위치와 현재 작업 위치를 보여 주는 물류 게임 지도"></canvas></div><div id="deadlines" class="dueStrip" aria-label="주문별 배송 마감"></div><p class="radio" id="radio" aria-live="polite"></p></section><section class="panel"><div class="kicker" id="chapter"></div><h2 id="heading"></h2><p class="hint" id="hint"></p><div id="actions" class="choices"></div><div id="extra"></div></section></div><section class="ledger"><h3>오늘의 주문 전표</h3><div class="tablewrap"><table><thead><tr><th>주문</th><th>배송처</th><th>상품</th><th>마감</th><th>상태</th></tr></thead><tbody id="ledger"></tbody></table></div></section><section class="scoreboard"><div class="bar"><h3>수업 전체 순위</h3><button id="reloadScores">새로고침</button></div><p id="best">기록 조회 중…</p><p id="mine"></p><p id="syncMsg" role="status"></p><p id="netMsg" role="status"></p><table><thead><tr><th>순위</th><th>플레이어</th><th>최고 점수</th><th>완주</th></tr></thead><tbody id="leaders"></tbody></table><details id="past" hidden><summary>내 최근 배송 기록</summary><table><thead><tr><th>완료 시각</th><th>득점</th><th>정시</th><th>소요</th></tr></thead><tbody id="history"></tbody></table></details><p class="note">정시 1건당 200점. 36분 이내 완주하면 시간 보너스 200점이며, 이후 1분마다 4점씩 줄어듭니다. 최고 점수 기준 상위 10명을 표시하며 동점은 공동 순위입니다.</p></section></main><nav class="modeNav" aria-label="게임 화면"><button data-view="game" aria-pressed="true">배송 게임</button><button data-view="orders" aria-pressed="false">주문 전표</button><button data-view="scores" aria-pressed="false">순위·기록</button></nav><footer>갑코딩 · Dr. Gabkeun Choi</footer>
 <script>
-// 문래 산책. 한 마디 열여섯 칸, 여덟 마디의 문답 선율.
+// 문래 저녁 배송 배경음악과 작업 효과음
 const $=id=>document.getElementById(id);
-const tune=[[76,0,79,0,0,76,74,0],[72,0,0,67,69,0,72,0],[74,0,77,0,76,74,0,69],[71,0,0,74,0,0,0,0],[76,79,0,81,0,79,76,0],[77,0,76,72,0,69,0,0],[74,0,71,0,74,77,76,74],[72,0,0,67,0,72,0,0]];
-const chords=[[48,55,64,67],[45,52,60,64],[50,57,65,69],[43,50,59,62],[48,55,64,67],[41,48,57,60],[43,50,59,65],[48,55,60,64]];
-let ac,music,fx,step=0,nextBeat=0,timer;
+const soundtrack=new Audio('audio/mullae-evening.mp3');
+soundtrack.loop=true;
+soundtrack.preload='none';
+let ac,music,fx;
 function volume(){if(!ac)return;music.gain.setTargetAtTime(($('musicVol').value/100)**1.6*.47,ac.currentTime,.04);fx.gain.setTargetAtTime(($('fxVol').value/100)**1.6*.65,ac.currentTime,.04)}
 function voice(bus,n,t,len,g,wave='sine',bend=0){const osc=ac.createOscillator(),env=ac.createGain();osc.type=wave;let f=440*2**((n-69)/12);osc.frequency.setValueAtTime(f,t);if(bend)osc.frequency.exponentialRampToValueAtTime(f*2**(bend/12),t+len);env.gain.setValueAtTime(.0001,t);env.gain.exponentialRampToValueAtTime(g,t+.009);env.gain.exponentialRampToValueAtTime(.0001,t+len);osc.connect(env).connect(bus);osc.start(t);osc.stop(t+len+.015)}
 function bell(bus,n,t,d,g){voice(bus,n,t,d,g);voice(bus,n+12,t,d*.45,g*.22,'triangle');voice(bus,n+19,t,d*.27,g*.09)}
-function barTick(){const beat=60/[96,96,90,108,88][phase]/2;while(nextBeat<ac.currentTime+.13){const b=Math.floor(step/8)%8,k=step%8,c=chords[b],t=nextBeat+(k%2?beat*.07:0),n=tune[b][k];if(n)bell(music,n+(phase===2?-12:0),t,beat*1.65,.19);if(k===0||k===4)voice(music,c[k===0?0:1]-12,t,beat*1.7,.29,'triangle');if(k===2||k===6){for(const j of [1,2,3])voice(music,c[j],t+.009*j,beat*1.2,.063,'triangle')}if(phase===3&&k%2)bell(music,c[1]+12,t,beat*.6,.06);if(phase!==4&&k%2===0)voice(music,k%4===0?41:89,t,.055,.09,'sine',-10);step++;nextBeat+=beat}}
-async function soundOn(){if(!ac){ac=new AudioContext();const limiter=ac.createDynamicsCompressor();limiter.connect(ac.destination);music=ac.createGain();fx=ac.createGain();music.connect(limiter);fx.connect(limiter);volume()}await ac.resume();if(!timer){nextBeat=ac.currentTime+.05;barTick();timer=setInterval(()=>{if(ac.state==='running')barTick()},55)}}
+async function soundOn(){
+ if(!ac){
+  ac=new AudioContext();const limiter=ac.createDynamicsCompressor();limiter.connect(ac.destination);
+  music=ac.createGain();fx=ac.createGain();music.connect(limiter);fx.connect(limiter);
+  ac.createMediaElementSource(soundtrack).connect(music);volume();
+ }
+ const ready=ac.resume();soundtrack.play().catch(()=>{});await ready;
+}
 function rustle(t,len,g,frequency){const count=Math.ceil(ac.sampleRate*len),buffer=ac.createBuffer(1,count,ac.sampleRate),samples=buffer.getChannelData(0);let seed=17;for(let i=0;i<count;i++){seed=(seed*16807)%2147483647;samples[i]=seed/1073741824-1}const source=ac.createBufferSource(),filter=ac.createBiquadFilter(),env=ac.createGain();source.buffer=buffer;filter.type='bandpass';filter.frequency.value=frequency;filter.Q.value=.8;env.gain.setValueAtTime(.0001,t);env.gain.linearRampToValueAtTime(g,t+.008);env.gain.exponentialRampToValueAtTime(.0001,t+len);source.connect(filter).connect(env).connect(fx);source.start(t)}
 function cue(kind){if(!ac)return;const t=ac.currentTime+.012;
  if(kind==='scan'){voice(fx,84,t,.076,.22);voice(fx,91,t+.082,.105,.18);return}
@@ -90,7 +97,7 @@ function cue(kind){if(!ac)return;const t=ac.currentTime+.012;
  if(kind==='move'){voice(fx,42,t,.32,.24,'triangle',7);bell(fx,70,t+.10,.16,.16);return}
  const notes={start:[72,76,79],deliver:[79,83,86],late:[72,69],win:[72,76,79,84,88]}[kind];notes.forEach((n,i)=>bell(fx,n,t+i*.105,kind==='win'?.47:.29,.24))}
 $('musicVol').oninput=volume;$('fxVol').oninput=volume;
-document.addEventListener('visibilitychange',()=>{if(!ac)return;if(document.hidden)ac.suspend();else{nextBeat=ac.currentTime+.05;ac.resume().catch(()=>{})}});
+document.addEventListener('visibilitychange',()=>{if(!ac)return;if(document.hidden){soundtrack.pause();ac.suspend()}else soundOn().catch(()=>{})});
 // 좌표 한 칸은 작업 통로 또는 배송 구간의 이동 시간을 나타낸다.
 const orders=[
  {id:'A',name:'문래 책방',item:'포장 봉투',color:'#ffd077',s:[1,1],d:[1,1],limit:33},
