@@ -118,3 +118,5 @@ html[data-device=phone-landscape] .attract{display:grid;grid-template-columns:1.
 html[data-device=phone-landscape] .gameMenu{flex-direction:column;border-top:0;border-left:2px solid #dab07c}
 html[data-device=phone-landscape] .gameMenu a{padding:8px 12px;font-size:16px}
 html[data-device^=phone] .pageTitle{margin:14px 0}
+
+#missionSelect{width:100%;margin:4px 0 10px;padding:8px;background:#192338;color:#ffda8f;border:2px solid #737791;border-radius:0;font:inherit}
