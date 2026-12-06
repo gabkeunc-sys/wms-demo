@@ -5,40 +5,37 @@
   const volume = document.getElementById('musicVol');
   const intro = new Audio('audio/logiboy-intro.mp3');
   intro.preload = 'auto';
-  let context, gain;
   let heard = false;
   let enterAfterIntro = false;
   let leaving = false;
 
   function updateVolume() {
     const level = (Number(volume.value) / 100) ** 1.5;
-    if (gain) gain.gain.setTargetAtTime(level, context.currentTime, 0.025);
-    else intro.volume = level;
+    intro.volume = level;
     intro.muted = level === 0;
   }
 
   function openMenu() {
     if (leaving) return;
     leaving = true;
-    if (gain && !intro.paused && !intro.muted) {
-      gain.gain.setTargetAtTime(0, context.currentTime, 0.025);
-      setTimeout(() => location.assign(start.href), 100);
-    } else location.assign(start.href);
+    intro.pause();
+    location.assign(start.href);
   }
 
-  async function playIntro() {
-    if (!context) {
-      context = new AudioContext();
-      gain = context.createGain();
-      context.createMediaElementSource(intro).connect(gain).connect(context.destination);
-      updateVolume();
-    }
-    await Promise.all([context.resume(), intro.play()]);
+  function playIntro() {
+    return intro.play();
   }
+
+  function unlockFromTitle(event) {
+    if (event.target.closest('a, button, input, dialog') || heard || intro.ended || intro.muted) return;
+    playIntro().catch(() => {});
+  }
+  document.querySelector('.titleArena').addEventListener('click', unlockFromTitle);
 
   intro.addEventListener('playing', () => {
-    if (heard || context?.state !== 'running') return;
+    if (heard) return;
     heard = true;
+    if (!enterAfterIntro) hint.textContent = '메뉴 열기';
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       title.animate([{ transform: 'scale(.93)' }, { transform: 'scale(1)' }], 300);
     }
@@ -69,10 +66,12 @@
 
   updateVolume();
   if (Number(volume.value) > 0) {
-    hint.textContent = '인트로 재생';
+    hint.textContent = '터치하면 음악 시작';
     playIntro().then(() => {
       heard = true;
       if (!enterAfterIntro) hint.textContent = '메뉴 열기';
-    }).catch(() => {});
+    }).catch(() => {
+      if (!heard && !enterAfterIntro) hint.textContent = '터치하면 음악 시작';
+    });
   }
 })();
