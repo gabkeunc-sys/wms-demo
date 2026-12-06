@@ -120,3 +120,19 @@ html[data-device=phone-landscape] .gameMenu a{padding:8px 12px;font-size:16px}
 html[data-device^=phone] .pageTitle{margin:14px 0}
 
 #missionSelect{width:100%;margin:4px 0 10px;padding:8px;background:#192338;color:#ffda8f;border:2px solid #737791;border-radius:0;font:inherit}
+:root{--ink:#131829;--lemon:#ffda30;--paper:#fff2cf;--punch:#ee4226}
+body{background-color:#12182a;background-image:radial-gradient(#32354a 1px,transparent 1px);background-size:7px 7px}
+header{border-bottom:3px solid var(--punch)}.hud{border-bottom:2px solid var(--lemon);background:#161a29}.hudInner b{color:var(--paper)}.hudInner>div:last-child b{color:var(--lemon)}
+.attract{border:4px solid var(--ink);outline:2px solid var(--paper);box-shadow:8px 8px var(--punch);background:var(--lemon)}
+.flyer{isolation:isolate;position:relative;overflow:hidden;aspect-ratio:2.35;background:repeating-linear-gradient(132deg,#ffdb30 0 45px,#ffcf27 46px 57px)}
+.courier{position:absolute;right:0;top:0;width:65%;height:100%;object-fit:cover;object-position:50% 40%;clip-path:polygon(19% 0,100% 0,100% 100%,0 100%)}.mast{position:absolute;top:19%;left:4%;transform:rotate(-5deg);color:var(--ink)}
+.mast p,.mast strong{display:table;margin:0;font-weight:1000;line-height:1.2}.mast p{font-size:clamp(22px,3vw,43px);letter-spacing:-.08em}.mast h1{margin:0 0 .12em;font:italic 1000 clamp(72px,9.5vw,142px)/.96 system-ui,sans-serif;letter-spacing:-.115em;color:#fff5d9;-webkit-text-stroke:2px var(--ink);paint-order:stroke fill;text-shadow:3px 3px var(--ink),6px 6px var(--ink),9px 9px #e53b23}.mast h1 span{color:#f44324}.mast strong{background:var(--ink);color:var(--lemon);padding:6px 12px;font-size:clamp(12px,1.3vw,19px)}
+.gameMenu{border-color:var(--ink)}.gameMenu a:first-child,.primary{background:var(--lemon);color:var(--ink)}.gameMenu a{color:var(--paper)}
+body[data-page=game] .top{position:relative;isolation:isolate;overflow:hidden;background:#ffd631;color:var(--ink);padding:12px 16px;border-left:6px solid var(--punch)}
+body[data-page=game] .top:before{content:"";position:absolute;z-index:-1;inset:0 12% 0 41%;background:url(courier.webp) center 33%/cover;clip-path:polygon(18% 0,100% 0,83% 100%,0 100%)}body[data-page=game] .top h1{background:var(--lemon);padding-right:8px;color:var(--ink);font-weight:1000}.stagebar,.routeNav a[aria-current]{border-color:var(--lemon);color:var(--lemon)}.panel{border-top:4px solid var(--punch)}.mapTarget{position:absolute;z-index:1;cursor:pointer;border:2px dashed var(--tint);border-radius:2px;background:transparent;padding:0}.mapTarget:focus-visible,.mapTarget:hover{outline:3px solid white;background:#ffffff32}.mapTarget.parcel{color:#231a21;border:3px solid #151525;background:linear-gradient(90deg,transparent 43%,#ffedbd 43% 57%,transparent 57%),var(--tint);font:1000 20px monospace;box-shadow:3px 3px #101225}
+html[data-device=phone-portrait] .flyer{aspect-ratio:4/4.35}
+html[data-device=phone-portrait] .courier{height:87%;width:100%;top:auto;bottom:0;object-fit:cover;object-position:center;clip-path:polygon(0 19%,100% 0,100% 100%,0 100%)}
+html[data-device=phone-portrait] .mast{left:4%;top:3%}html[data-device=phone-portrait] .mast h1{font-size:clamp(62px,19vw,94px)}html[data-device=phone-portrait] .mast p{font-size:19px}
+html[data-device=phone-portrait] .gameMenu{display:grid;grid-template-columns:1fr 1fr;padding:0}html[data-device=phone-portrait] .gameMenu a:first-child{grid-column:1/-1;font-size:20px}html[data-device=phone-portrait] .gameMenu a{padding:14px}
+html[data-device=phone-portrait] body[data-page=game] .layout{max-width:100%;aspect-ratio:auto;grid-template-rows:auto auto}html[data-device=phone-portrait] .scene .art{aspect-ratio:288/184}html[data-device=phone-portrait] .top:before{inset:0 10% 0 47%}
+html[data-device=phone-landscape] .flyer{aspect-ratio:1.95}html[data-device=phone-landscape] .mast h1{font-size:55px}html[data-device=tablet-portrait] .flyer{aspect-ratio:1.7}

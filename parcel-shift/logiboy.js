@@ -87,7 +87,7 @@ $('hint').textContent=['책방 마감은 18시 33분. 창고 동선을 줄이고
 $('actions').replaceChildren();$('extra').replaceChildren();if(phase===0){$('hint').textContent=missions[mission].brief;makeNameForm()}else if(phase===4){$('extra').append(el('p',player+' · '+points(ontime(),mins)+'점','stat'),el('p','정시 '+ontime()+'/4건 · 총 '+mins+'분','stat'),el('p','카트 이동 '+walk+'분'+(handling?' · 고정끈 점검 '+handling+'분':'')+' · 피킹 4분 · 상차 4분 · 주행 '+drive+'분 · 재취급 '+reshuffle+'분 · 인계 4분','note'));if(prior)$('extra').append(el('p','직전 근무  정시 '+prior.on+'/4건 · '+prior.mins+'분','note'));btn('다음 임무로 출동',()=>{const ids=Object.keys(missions);mission=ids[(ids.indexOf(mission)+1)%ids.length];reset();configureMission();render()});btn('같은 임무 다시 도전',start);const sw=el('button','플레이어 변경','switchPlayer');sw.onclick=()=>{reset();render();$('playerName').focus();$('playerName').select()};$('extra').append(sw)}else{choices();if(phase===1&&picked.length===4)btn('출고장 복귀 · '+dist(where,dock)+'분',toDock);if(phase===2&&loads.length===4)btn('탑차 출발',depart)}
 if(phase===1&&mission==='bouquet')$('hint').textContent+=' 화환을 실은 뒤에는 피킹마다 2분이 추가됩니다.';
  if(phase===3&&mission==='market')$('hint').textContent+=' 표시된 주행 시간에는 권역 횡단 5분이 포함됩니다.';
- $('radio').textContent=phase===0?'18시 출고조 · 오늘 맡을 배송 임무를 선택하세요.':msg;draw()}
+ $('radio').textContent=phase===0?'18시 출고조 · 오늘 맡을 배송 임무를 선택하세요.':msg;draw();mapControls()}
 function renderOrders(){$('ledger').replaceChildren();orders.forEach((o,i)=>{const drop=drops.find(v=>v.i===i),tr=el('tr','');[o.id,o.name,o.item,fmt(o.limit),drop?fmt(drop.at)+(drop.at<=o.limit?' 정시':' 지연'):stack.includes(i)?'차량 적재':picked.includes(i)?'피킹 완료':'대기'].forEach(v=>tr.append(el('td',v)));$('ledger').append(tr)})}
 // 작은 등각 투영 무대. 모든 지형과 소품은 게임 좌표에 맞춰 그린다.
 const board=$('board'),g=board?.getContext('2d');
@@ -143,6 +143,29 @@ function draw(){
  sprite('worker',x-9,y-8,{a:black,b:teal,c:'#f3bc91',d:orange,e:cream},1);crate(x+2,y-2,10,8,gold);rect(x+2,y+6,12,2,steel);rect(x+3,y+8,2,2,black);rect(x+11,y+8,2,2,black)}
  if(moving)frame=requestAnimationFrame(draw)
 }
+function mapControls(){
+ if(!board)return;
+ const art=board.parentElement;
+ art.querySelectorAll('.mapTarget').forEach(button=>button.remove());
+ if(phase<1||phase>3)return;
+ const scale=Math.min(art.clientWidth/288,art.clientHeight/184);
+ if(!scale)return;
+ const left=(art.clientWidth-288*scale)/2,top=(art.clientHeight-184*scale)/2;
+ orders.forEach((order,i)=>{
+  const choice=$('actions').children[i];
+  if(!choice||choice.disabled)return;
+  const loadingBay=phase===2,[u,v]=phase===3?order.d:order.s;
+  const x=loadingBay?47+i*65:19+u*64,y=loadingBay?164:34+v*32.5;
+  const button=el('button',loadingBay?order.id:'','mapTarget');
+  button.classList.toggle('parcel',loadingBay);
+  button.style.setProperty('--tint',order.color);
+  const width=Math.max(42,(loadingBay?33:42)*scale),height=Math.max(40,(loadingBay?22:31)*scale);
+  Object.assign(button.style,{width:width+'px',height:height+'px',left:Math.max(0,Math.min(art.clientWidth-width,left+x*scale-width/2))+'px',top:Math.max(0,Math.min(art.clientHeight-height,top+y*scale-height/2))+'px'});
+  button.setAttribute('aria-label',choice.textContent);
+  button.onclick=()=>choice.click();art.append(button);
+ });
+}
+if(board)new ResizeObserver(mapControls).observe(board.parentElement);
 const scoreApi='https://ykbqtumseihaozznaoid.supabase.co/rest/v1';
 const publicKey='sb_publishable_vCVe6t4TaDY54r_aOtUd0Q_wLdc-cEi';
 const prefix='parcelShift.pending.';
